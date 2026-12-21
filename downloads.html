@@ -3,89 +3,300 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DOWNLOADS - Space Taft</title>
+    <meta name="description" content="Download official Space Taft brochures or request leasing forms and sample agreements." />
+    <title>Downloads &amp; Document Vault — Space Taft | Pacific Avelex</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231A246B'/%3E%3Crect x='7' y='7' width='13' height='13' fill='none' stroke='%23C0A585' stroke-width='2.5'/%3E%3Crect x='13' y='13' width='12' height='12' fill='none' stroke='%23EFE6BD' stroke-width='2'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-        <header class="main-header">
-            <nav class="main-nav">
-                <a href="index.html" class="logo">
-                     <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" class="logo-img"/>
-                </a>
-                <ul class="nav-links">
-                    <li><a href="index.html" class="{% if page.url == '/' %}active{% endif %}">HOME</a></li>
-                    <li><a href="space-taft.html" class="logo-text {% if page.url contains 'space-taft' %}active{% endif %}">SPACE TAFT</a></li>
-                    <li><a href="updates.html" class="{% if page.url contains 'updates' %}active{% endif %}">UPDATES</a></li>
-                    <li><a href="downloads.html" class="active">DOWNLOADS</a></li>
-                    <li><a href="contact.html" class="{% if page.url contains 'contact' %}active{% endif %}">CONTACT</a></li>
+    <!-- Global Sticky Glassmorphic Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand-link" aria-label="Pacific Avelex — Space Taft Home">
+                <span class="brand-logo-wrap">
+                    <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" class="brand-logo-img" />
+                </span>
+                <span class="brand-wordmark">
+                    <span class="brand-wordmark-title">Space Taft</span>
+                    <span class="brand-wordmark-sub">1952 Taft Ave · Manila</span>
+                </span>
+            </a>
+
+            <nav class="primary-nav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="space-taft.html" class="nav-link">Space Taft</a></li>
+                    <li><a href="updates.html" class="nav-link">Updates</a></li>
+                    <li><a href="downloads.html" class="nav-link active" aria-current="page">Downloads</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
                 </ul>
             </nav>
-            <div class="header-blue-line"></div>
-        </header>
 
-    <main>
-        <section class="page-header themed-section">
-            <div class="section-container">
-                <h1 class="gradient-text">Downloads</h1>
-                <p class="section-intro">Find and download essential documents about Space Taft here.</p>
+            <div class="header-actions">
+                <a href="contact.html" class="btn btn-primary header-cta">
+                    <span>Inquire Now</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h11" />
+                    </svg>
+                </button>
             </div>
-        </section>
+        </div>
+        <div class="scroll-progress" aria-hidden="true"></div>
+    </header>
 
-        <section class="downloads-grid-section">
-            <div class="section-container">
-                <div class="downloads-grid">
+    <!-- Full-Screen Animated Mobile Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site Navigation">
+        <div class="mobile-drawer-top">
+            <a href="index.html" class="brand-link">
+                <span class="brand-logo-wrap">
+                    <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" class="brand-logo-img" />
+                </span>
+                <span class="brand-wordmark" style="display:flex;">
+                    <span class="brand-wordmark-title">Space Taft</span>
+                    <span class="brand-wordmark-sub">Pacific Avelex</span>
+                </span>
+            </a>
+            <button type="button" id="mobile-drawer-close" class="mobile-drawer-close" aria-label="Close navigation menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" />
+                </svg>
+            </button>
+        </div>
 
-                    <a href="assets/space-taft-flyer.pdf" class="download-item">
-                        <img src="images/space-taft-flyer.jpg" alt="Space Taft Flyer Thumbnail" />
-                        <div class="download-content">
-                            <h3>Space Taft Flyer</h3>
-                            <p class="download-description">Redefining Dormitory Living</p>
-                        </div>
-                    </a>
+        <ul class="mobile-drawer-nav">
+            <li><a href="index.html" class="mobile-drawer-link"><span>Home</span><span class="mono-label">01</span></a></li>
+            <li><a href="space-taft.html" class="mobile-drawer-link"><span>Space Taft</span><span class="mono-label">02</span></a></li>
+            <li><a href="updates.html" class="mobile-drawer-link"><span>Updates</span><span class="mono-label">03</span></a></li>
+            <li><a href="downloads.html" class="mobile-drawer-link active"><span>Downloads</span><span class="mono-label">04</span></a></li>
+            <li><a href="contact.html" class="mobile-drawer-link"><span>Contact</span><span class="mono-label">05</span></a></li>
+        </ul>
 
-                    <a href="#" class="download-item">
-                        <div class="download-placeholder">
-                            <span>📄</span>
-                        </div>
-                        <div class="download-content">
-                            <h3>Application Form</h3>
-                            <p class="download-description">Download and fill out the form to apply for a unit.</p>
-                        </div>
-                    </a>
+        <div class="mobile-drawer-footer">
+            <div class="mobile-drawer-meta">
+                <strong>1952 Taft Avenue, Malate, Manila</strong>
+                <span>+63 2 521 5717 · info@spacetaft.com</span>
+            </div>
+            <a href="contact.html" class="btn btn-primary">Schedule a Viewing</a>
+        </div>
+    </div>
 
-                    <a href="#" class="download-item">
-                        <div class="download-placeholder">
-                            <span>📄</span>
-                        </div>
-                        <div class="download-content">
-                            <h3>Sample Lease Agreement</h3>
-                            <p class="download-description">Review the terms and conditions of our lease agreement.</p>
-                        </div>
-                    </a>
-
+    <main id="main-content">
+        <!-- Editorial Page Hero -->
+        <section class="page-hero">
+            <div class="container page-hero-inner">
+                <div class="page-hero-copy">
+                    <span class="eyebrow">Brochures &amp; Leasing Forms</span>
+                    <h1>Document <span class="serif-accent">Vault</span></h1>
+                    <p>Find and download essential documents about Space Taft here.</p>
+                </div>
+                <div class="page-hero-meta">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6z" /><path stroke-linecap="round" stroke-linejoin="round" d="M14 2v6h6" />
+                    </svg>
+                    <div>
+                        <span class="mono-label" style="display:block; color: var(--navy-deep);">3 Resources</span>
+                        <span style="font-size: 0.82rem; color: var(--ink-muted);">Preview or request copies</span>
+                    </div>
                 </div>
             </div>
         </section>
 
+        <!-- Modern Document Vault Grid -->
+        <section class="section-pad" aria-label="Downloadable Documents">
+            <div class="container">
+                <div class="vault-grid">
+                    <!-- 1. Space Taft Flyer -->
+                    <article class="vault-card featured">
+                        <div>
+                            <div class="vault-visual">
+                                <span class="vault-status-pill">Brochure PDF</span>
+                                <img src="images/space-taft-flyer.jpg" width="200" height="131" alt="Space Taft Flyer Thumbnail" />
+                            </div>
+                            <div style="margin-top: 1.25rem;">
+                                <span class="mono-label" style="color: var(--navy-deep); display:block; margin-bottom: 0.3rem;">Official Overview</span>
+                                <h3>Space Taft Flyer</h3>
+                                <p>Redefining Dormitory Living &mdash; project overview, location highlights, and unit configurations.</p>
+                            </div>
+                        </div>
+
+                        <div class="vault-actions">
+                            <button type="button" class="btn btn-primary btn-sm"
+                                data-pdf-preview
+                                data-pdf-available="false"
+                                data-pdf-url="assets/space-taft-flyer.pdf"
+                                data-pdf-title="Space Taft Flyer"
+                                data-pdf-date="Official Brochure"
+                                data-pdf-thumb="images/space-taft-flyer.jpg"
+                                data-pdf-desc="Redefining Dormitory Living — Space Taft 28-storey condormitel overview brochure.">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" /><circle cx="12" cy="12" r="3" /></svg>
+                                <span>Preview Flyer</span>
+                            </button>
+                            <a href="assets/space-taft-flyer.pdf" download class="btn btn-outline btn-sm">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" /></svg>
+                                <span>Download Flyer</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 2. Application Form -->
+                    <article class="vault-card">
+                        <div>
+                            <div class="vault-visual">
+                                <span class="vault-status-pill pending">Coming Soon</span>
+                                <div class="vault-svg-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6M9 16h6M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 2v6h6" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div style="margin-top: 1.25rem;">
+                                <span class="mono-label" style="color: var(--ink-muted); display:block; margin-bottom: 0.3rem;">Tenant Onboarding</span>
+                                <h3>Application Form</h3>
+                                <p>Download and fill out the form to apply for a unit.</p>
+                            </div>
+                        </div>
+
+                        <div class="vault-actions">
+                            <div id="notice-app" class="vault-inline-note" role="status">
+                                Direct PDF upload coming soon. Request an immediate digital copy from our Leasing Desk below.
+                            </div>
+                            <a href="contact.html?unit=application-form" class="btn btn-primary btn-sm">
+                                <span>Request via Contact</span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" /></svg>
+                            </a>
+                            <a href="#" data-vault-notice="notice-app" class="btn btn-outline btn-sm">Check Direct Download</a>
+                        </div>
+                    </article>
+
+                    <!-- 3. Sample Lease Agreement -->
+                    <article class="vault-card">
+                        <div>
+                            <div class="vault-visual">
+                                <span class="vault-status-pill pending">Coming Soon</span>
+                                <div class="vault-svg-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 2v6h6M9 15l2 2 4-4" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div style="margin-top: 1.25rem;">
+                                <span class="mono-label" style="color: var(--ink-muted); display:block; margin-bottom: 0.3rem;">Leasing Terms</span>
+                                <h3>Sample Lease Agreement</h3>
+                                <p>Review the terms and conditions of our lease agreement.</p>
+                            </div>
+                        </div>
+
+                        <div class="vault-actions">
+                            <div id="notice-lease" class="vault-inline-note" role="status">
+                                Direct PDF upload coming soon. Request a sample lease copy from our Leasing Desk below.
+                            </div>
+                            <a href="contact.html?unit=lease-agreement" class="btn btn-primary btn-sm">
+                                <span>Request via Contact</span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" /></svg>
+                            </a>
+                            <a href="#" data-vault-notice="notice-lease" class="btn btn-outline btn-sm">Check Direct Download</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer class="main-footer">
-        <div class="footer-content">
-            <div class="footer-contact">
-                <h4>Contact Details</h4>
-                <p><strong>Phone:</strong> +63 2 521 5717</p>
-                <p><strong>Address:</strong> 1952 Taft Avenue, Malate, Manila, Philippines</p>
+    <!-- In-Page Flyer Quick-Preview Modal -->
+    <div id="pdf-preview-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="pdf-modal-title">
+        <div class="modal-dialog">
+            <div class="modal-toolbar">
+                <h3 id="pdf-modal-title" class="modal-title">Space Taft Flyer</h3>
+                <div class="modal-controls">
+                    <a id="pdf-modal-download" href="assets/space-taft-flyer.pdf" download class="btn btn-primary btn-sm">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" /></svg>
+                        <span>Direct Download</span>
+                    </a>
+                    <button type="button" id="pdf-modal-close" class="modal-ctrl-btn" aria-label="Close document preview">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" /></svg>
+                    </button>
+                </div>
             </div>
+            <div id="pdf-modal-body" class="pdf-modal-body"></div>
         </div>
-        <div class="footer-bottom">
-            <p class="footer-copyright">©2025 Pacific Avelex. All rights reserved.</p>
-            <p class="footer-credit">Developed by Antonio III Buenafe
-                                <br><br> ADVISORY: This is only a speculative redesign created for educational and portfolio purposes. It is not affiliated with or endorsed by Pacific Avelex.
-            </p>
+    </div>
+
+    <!-- Collapsible Speculative Redesign Portfolio Pill -->
+    <aside id="portfolio-pill" class="portfolio-pill" aria-label="Portfolio Redesign Notice">
+        <div class="portfolio-pill-panel">
+            <strong>Speculative Portfolio Redesign</strong>
+            <p>Developed by Antonio III Buenafe. Created strictly for educational and UI/UX portfolio purposes—not affiliated with or endorsed by Pacific Avelex.</p>
+        </div>
+        <button type="button" id="portfolio-pill-trigger" class="portfolio-pill-trigger" aria-expanded="false">
+            <span class="portfolio-pill-dot" aria-hidden="true"></span>
+            <span>Speculative Redesign</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 15l-6-6-6 6" />
+            </svg>
+        </button>
+    </aside>
+
+    <!-- Global Architectural Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand-plaque">
+                        <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" />
+                    </div>
+                    <p class="footer-tagline">
+                        Space Taft is a 28-storey condormitel along Taft Avenue upgrading urban living for students, health workers, and young professionals.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="space-taft.html">Space Taft Details</a></li>
+                        <li><a href="updates.html">Construction Updates</a></li>
+                        <li><a href="downloads.html">Document Vault</a></li>
+                        <li><a href="contact.html">Contact &amp; Leasing</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Contact Details</h3>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-5.2-7-11a7 7 0 1114 0c0 5.8-7 11-7 11z" /><circle cx="12" cy="10" r="2.5" /></svg>
+                            <span>1952 Taft Avenue, Malate, Manila, Philippines</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 16.92z" /></svg>
+                            <a href="tel:+6325215717">+63 2 521 5717</a>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path stroke-linecap="round" stroke-linejoin="round" d="M3 7l9 6 9-6" /></svg>
+                            <a href="mailto:info@spacetaft.com">info@spacetaft.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy;2026 Pacific Avelex. All rights reserved.</p>
+                <p class="footer-advisory">
+                    Developed by Antonio III Buenafe &mdash; ADVISORY: This is only a speculative redesign created for educational and portfolio purposes. It is not affiliated with or endorsed by Pacific Avelex.
+                </p>
+            </div>
         </div>
     </footer>
 

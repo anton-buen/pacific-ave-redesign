@@ -3,119 +3,451 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>UPDATES - Space Taft</title>
+    <meta name="description" content="Chronological construction milestones and archival progress reports for Space Taft by Pacific Avelex." />
+    <title>Construction Updates — Space Taft | Pacific Avelex</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231A246B'/%3E%3Crect x='7' y='7' width='13' height='13' fill='none' stroke='%23C0A585' stroke-width='2.5'/%3E%3Crect x='13' y='13' width='12' height='12' fill='none' stroke='%23EFE6BD' stroke-width='2'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-        <header class="main-header">
-            <nav class="main-nav">
-                <a href="index.html" class="logo">
-                     <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" class="logo-img"/>
-                </a>
-                <ul class="nav-links">
-                    <li><a href="index.html" class="{% if page.url == '/' %}active{% endif %}">HOME</a></li>
-                    <li><a href="space-taft.html" class="logo-text {% if page.url contains 'space-taft' %}active{% endif %}">SPACE TAFT</a></li>
-                    <li><a href="updates.html" class="active" >UPDATES</a></li>
-                    <li><a href="downloads.html" class="{% if page.url contains 'downloads' %}active{% endif %}">DOWNLOADS</a></li>
-                    <li><a href="contact.html" class="{% if page.url contains 'contact' %}active{% endif %}">CONTACT</a></li>
+    <!-- Global Sticky Glassmorphic Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand-link" aria-label="Pacific Avelex — Space Taft Home">
+                <span class="brand-logo-wrap">
+                    <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" class="brand-logo-img" />
+                </span>
+                <span class="brand-wordmark">
+                    <span class="brand-wordmark-title">Space Taft</span>
+                    <span class="brand-wordmark-sub">1952 Taft Ave · Manila</span>
+                </span>
+            </a>
+
+            <nav class="primary-nav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="space-taft.html" class="nav-link">Space Taft</a></li>
+                    <li><a href="updates.html" class="nav-link active" aria-current="page">Updates</a></li>
+                    <li><a href="downloads.html" class="nav-link">Downloads</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
                 </ul>
             </nav>
-            <div class="header-blue-line"></div>
-        </header>
 
-    <main>
-        <section class="page-header themed-section">
-            <div class="section-container">
-                <h1 class="gradient-text">Construction Updates</h1>
-                <p class="section-intro">Stay informed with the latest progress on the Space Taft building.</p>
+            <div class="header-actions">
+                <a href="contact.html" class="btn btn-primary header-cta">
+                    <span>Inquire Now</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h11" />
+                    </svg>
+                </button>
             </div>
-        </section>
+        </div>
+        <div class="scroll-progress" aria-hidden="true"></div>
+    </header>
 
-        <section class="updates-grid-section">
-            <div class="section-container">
-                <div class="updates-grid">
+    <!-- Full-Screen Animated Mobile Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site Navigation">
+        <div class="mobile-drawer-top">
+            <a href="index.html" class="brand-link">
+                <span class="brand-logo-wrap">
+                    <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" class="brand-logo-img" />
+                </span>
+                <span class="brand-wordmark" style="display:flex;">
+                    <span class="brand-wordmark-title">Space Taft</span>
+                    <span class="brand-wordmark-sub">Pacific Avelex</span>
+                </span>
+            </a>
+            <button type="button" id="mobile-drawer-close" class="mobile-drawer-close" aria-label="Close navigation menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" />
+                </svg>
+            </button>
+        </div>
 
-                    <a href="assets/space-taft-construction-update-May-2017.pdf" class="update-item">
-                        <img src="images/updates/Space-Taft-May-2017.jpg" alt="Construction Update May 2017" />
-                        <div class="update-content">
-                            <h3>Construction Update</h3>
-                            <p class="update-date">May 2017</p>
-                        </div>
-                    </a>
+        <ul class="mobile-drawer-nav">
+            <li><a href="index.html" class="mobile-drawer-link"><span>Home</span><span class="mono-label">01</span></a></li>
+            <li><a href="space-taft.html" class="mobile-drawer-link"><span>Space Taft</span><span class="mono-label">02</span></a></li>
+            <li><a href="updates.html" class="mobile-drawer-link active"><span>Updates</span><span class="mono-label">03</span></a></li>
+            <li><a href="downloads.html" class="mobile-drawer-link"><span>Downloads</span><span class="mono-label">04</span></a></li>
+            <li><a href="contact.html" class="mobile-drawer-link"><span>Contact</span><span class="mono-label">05</span></a></li>
+        </ul>
 
-                    <a href="assets/space-taft-construction-update-November-2016.pdf" class="update-item">
-                        <img src="images/updates/Space-Taft-November-2016.jpg" alt="Construction Update November 2016" />
-                        <div class="update-content">
-                            <h3>Construction Update</h3>
-                            <p class="update-date">November 2016</p>
-                        </div>
-                    </a>
+        <div class="mobile-drawer-footer">
+            <div class="mobile-drawer-meta">
+                <strong>1952 Taft Avenue, Malate, Manila</strong>
+                <span>+63 2 521 5717 · info@spacetaft.com</span>
+            </div>
+            <a href="contact.html" class="btn btn-primary">Schedule a Viewing</a>
+        </div>
+    </div>
 
-                    <a href="assets/space-taft-construction-update-February-2017.pdf" class="update-item">
-                        <img src="images/updates/Space-Taft-Feb-2017.jpg" alt="Construction Update February 2017" />
-                        <div class="update-content">
-                            <h3>Construction Update</h3>
-                            <p class="update-date">February 2017</p>
-                        </div>
-                    </a>
-
-                    <a href="assets/space-taft-construction-update-April-2016.pdf" class="update-item">
-                        <img src="images/updates/Space-Taft-April-2016.jpg" alt="Construction Update April 2016" />
-                        <div class="update-content">
-                            <h3>Construction Update</h3>
-                            <p class="update-date">April 2016</p>
-                        </div>
-                    </a>
-
-                    <a href="assets/space-taft-construction-updates-July-2016.pdf" class="update-item">
-                        <img src="images/updates/Space-Taft-July-2016.jpg" alt="Construction Update July 2016" />
-                        <div class="update-content">
-                            <h3>Construction Update</h3>
-                            <p class="update-date">July 2016</p>
-                        </div>
-                    </a>
-
-                    <a href="assets/space-taft-construction-update-February-2016.pdf" class="update-item">
-                        <img src="images/updates/Space-Taft-February-2016.jpg" alt="Construction Update February 2016" />
-                        <div class="update-content">
-                            <h3>Construction Update</h3>
-                            <p class="update-date">February 2016</p>
-                        </div>
-                    </a>
-
-                    <a href="assets/space-taft-construction-update-August-2015.pdf" class="update-item">
-                        <img src="images/updates/Space-Taft-August-2015.jpg" alt="Construction Update August 2015" />
-                        <div class="update-content">
-                            <h3>Construction Update</h3>
-                            <p class="update-date">August 2015</p>
-                        </div>
-                    </a>
+    <main id="main-content">
+        <!-- Editorial Page Hero -->
+        <section class="page-hero">
+            <div class="container page-hero-inner">
+                <div class="page-hero-copy">
+                    <span class="eyebrow">Architectural Progress Log</span>
+                    <h1>Construction <span class="serif-accent">Updates</span></h1>
+                    <p>Stay informed with the latest progress on the Space Taft building.</p>
+                </div>
+                <div class="page-hero-meta">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                        <rect x="3" y="4" width="18" height="18" rx="2" /><path stroke-linecap="round" d="M16 2v4M8 2v4M3 10h18" />
+                    </svg>
+                    <div>
+                        <span class="mono-label" style="display:block; color: var(--navy-deep);">7 Milestones</span>
+                        <span style="font-size: 0.82rem; color: var(--ink-muted);">Aug 2015 &ndash; May 2017</span>
+                    </div>
                 </div>
             </div>
         </section>
 
+        <!-- Chronological Milestone Timeline -->
+        <section class="section-pad" aria-label="Construction Update Timeline">
+            <div class="container">
+                <div class="timeline-controls">
+                    <div class="filter-pills" style="margin-bottom:0;" data-filter-group="updates" role="group" aria-label="Filter Construction Updates by Year">
+                        <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">
+                            <span>All</span>
+                            <span class="filter-pill-count">7</span>
+                        </button>
+                        <button type="button" class="filter-pill" data-filter="2017" aria-pressed="false">
+                            <span>2017</span>
+                            <span class="filter-pill-count">2</span>
+                        </button>
+                        <button type="button" class="filter-pill" data-filter="2016" aria-pressed="false">
+                            <span>2016</span>
+                            <span class="filter-pill-count">4</span>
+                        </button>
+                        <button type="button" class="filter-pill" data-filter="2015" aria-pressed="false">
+                            <span>2015</span>
+                            <span class="filter-pill-count">1</span>
+                        </button>
+                    </div>
+                    <p class="mono-label" style="color: var(--ink-muted);" data-filter-status="updates" data-noun="milestones">Showing 7 of 7 milestones</p>
+                </div>
+
+                <div class="timeline-track">
+                    <!-- 1. May 2017 -->
+                    <article class="timeline-card" data-filter-target="updates" data-category="2017">
+                        <div class="timeline-thumb">
+                            <img src="images/updates/Space-Taft-May-2017.jpg" width="200" height="147" alt="Construction Update May 2017" />
+                        </div>
+                        <div class="timeline-body">
+                            <div class="timeline-date-row">
+                                <span class="timeline-date-badge">May 2017</span>
+                                <span class="timeline-milestone-num">Milestone 07 · Interior Handover Fit-Out</span>
+                            </div>
+                            <h3>Construction Update &mdash; May 2017</h3>
+                            <p>Unit entryway completion featuring finished timber doors with digital lock hardware, kitchen countertop, sink fixture, and built-in storage cabinetry.</p>
+                        </div>
+                        <div class="timeline-actions">
+                            <button type="button" class="btn btn-primary btn-sm"
+                                data-pdf-preview
+                                data-pdf-available="false"
+                                data-pdf-url="assets/space-taft-construction-update-May-2017.pdf"
+                                data-pdf-title="Construction Update"
+                                data-pdf-date="May 2017"
+                                data-pdf-thumb="images/updates/Space-Taft-May-2017.jpg"
+                                data-pdf-desc="Progress bulletin documenting interior unit fit-out, digital lock door hardware, kitchen counter, and cabinetry installation.">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" /><circle cx="12" cy="12" r="3" /></svg>
+                                <span>Quick Preview</span>
+                            </button>
+                            <a href="assets/space-taft-construction-update-May-2017.pdf" download class="btn btn-outline btn-sm">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" /></svg>
+                                <span>Download PDF</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 2. February 2017 -->
+                    <article class="timeline-card" data-filter-target="updates" data-category="2017">
+                        <div class="timeline-thumb">
+                            <img src="images/updates/Space-Taft-Feb-2017.jpg" width="200" height="147" alt="Construction Update February 2017" />
+                        </div>
+                        <div class="timeline-body">
+                            <div class="timeline-date-row">
+                                <span class="timeline-date-badge">February 2017</span>
+                                <span class="timeline-milestone-num">Milestone 06 · Atrium &amp; Lobby Finishes</span>
+                            </div>
+                            <h3>Construction Update &mdash; February 2017</h3>
+                            <p>Double-height commercial and residential lobby progress showing main atrium stairs, metal balustrades, and interior floor tiling.</p>
+                        </div>
+                        <div class="timeline-actions">
+                            <button type="button" class="btn btn-primary btn-sm"
+                                data-pdf-preview
+                                data-pdf-available="false"
+                                data-pdf-url="assets/space-taft-construction-update-February-2017.pdf"
+                                data-pdf-title="Construction Update"
+                                data-pdf-date="February 2017"
+                                data-pdf-thumb="images/updates/Space-Taft-Feb-2017.jpg"
+                                data-pdf-desc="Progress bulletin covering the double-height lobby atrium staircase, handrails, and ground-level finishing works.">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" /><circle cx="12" cy="12" r="3" /></svg>
+                                <span>Quick Preview</span>
+                            </button>
+                            <a href="assets/space-taft-construction-update-February-2017.pdf" download class="btn btn-outline btn-sm">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" /></svg>
+                                <span>Download PDF</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 3. November 2016 -->
+                    <article class="timeline-card" data-filter-target="updates" data-category="2016">
+                        <div class="timeline-thumb">
+                            <img src="images/updates/Space-Taft-November-2016.jpg" width="200" height="151" alt="Construction Update November 2016" />
+                        </div>
+                        <div class="timeline-body">
+                            <div class="timeline-date-row">
+                                <span class="timeline-date-badge">November 2016</span>
+                                <span class="timeline-milestone-num">Milestone 05 · Residential Corridors</span>
+                            </div>
+                            <h3>Construction Update &mdash; November 2016</h3>
+                            <p>Typical dormitory floor corridor completion with tiled walkways, painted partitions, ceiling finishes, and installed unit entry doors.</p>
+                        </div>
+                        <div class="timeline-actions">
+                            <button type="button" class="btn btn-primary btn-sm"
+                                data-pdf-preview
+                                data-pdf-available="false"
+                                data-pdf-url="assets/space-taft-construction-update-November-2016.pdf"
+                                data-pdf-title="Construction Update"
+                                data-pdf-date="November 2016"
+                                data-pdf-thumb="images/updates/Space-Taft-November-2016.jpg"
+                                data-pdf-desc="Progress bulletin highlighting finished residential floor corridors, tilework, and unit doorway installations.">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" /><circle cx="12" cy="12" r="3" /></svg>
+                                <span>Quick Preview</span>
+                            </button>
+                            <a href="assets/space-taft-construction-update-November-2016.pdf" download class="btn btn-outline btn-sm">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" /></svg>
+                                <span>Download PDF</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 4. July 2016 -->
+                    <article class="timeline-card" data-filter-target="updates" data-category="2016">
+                        <div class="timeline-thumb">
+                            <img src="images/updates/Space-Taft-July-2016.jpg" width="201" height="152" alt="Construction Update July 2016" />
+                        </div>
+                        <div class="timeline-body">
+                            <div class="timeline-date-row">
+                                <span class="timeline-date-badge">July 2016</span>
+                                <span class="timeline-milestone-num">Milestone 04 · Model Unit Showcase</span>
+                            </div>
+                            <h3>Construction Update &mdash; July 2016</h3>
+                            <p>Dressed-up model condormitel unit interior featuring bunk bed frames, study desk layout, window air-conditioning, and stainless kitchen sink.</p>
+                        </div>
+                        <div class="timeline-actions">
+                            <button type="button" class="btn btn-primary btn-sm"
+                                data-pdf-preview
+                                data-pdf-available="false"
+                                data-pdf-url="assets/space-taft-construction-updates-July-2016.pdf"
+                                data-pdf-title="Construction Update"
+                                data-pdf-date="July 2016"
+                                data-pdf-thumb="images/updates/Space-Taft-July-2016.jpg"
+                                data-pdf-desc="Progress bulletin featuring the dressed-up Space Taft model unit with bunk beds, study desk, and kitchen fixture.">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" /><circle cx="12" cy="12" r="3" /></svg>
+                                <span>Quick Preview</span>
+                            </button>
+                            <a href="assets/space-taft-construction-updates-July-2016.pdf" download class="btn btn-outline btn-sm">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" /></svg>
+                                <span>Download PDF</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 5. April 2016 -->
+                    <article class="timeline-card" data-filter-target="updates" data-category="2016">
+                        <div class="timeline-thumb">
+                            <img src="images/updates/Space-Taft-April-2016.jpg" width="200" height="151" alt="Construction Update April 2016" />
+                        </div>
+                        <div class="timeline-body">
+                            <div class="timeline-date-row">
+                                <span class="timeline-date-badge">April 2016</span>
+                                <span class="timeline-milestone-num">Milestone 03 · Ceiling &amp; Electrical Works</span>
+                            </div>
+                            <h3>Construction Update &mdash; April 2016</h3>
+                            <p>On-site architectural ceiling cove installation, recessed lighting rough-ins, and interior partition wall finishing across common zones.</p>
+                        </div>
+                        <div class="timeline-actions">
+                            <button type="button" class="btn btn-primary btn-sm"
+                                data-pdf-preview
+                                data-pdf-available="false"
+                                data-pdf-url="assets/space-taft-construction-update-April-2016.pdf"
+                                data-pdf-title="Construction Update"
+                                data-pdf-date="April 2016"
+                                data-pdf-thumb="images/updates/Space-Taft-April-2016.jpg"
+                                data-pdf-desc="Progress bulletin covering interior ceiling framing, lighting installation, and common-area wall finishing.">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" /><circle cx="12" cy="12" r="3" /></svg>
+                                <span>Quick Preview</span>
+                            </button>
+                            <a href="assets/space-taft-construction-update-April-2016.pdf" download class="btn btn-outline btn-sm">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" /></svg>
+                                <span>Download PDF</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 6. February 2016 -->
+                    <article class="timeline-card" data-filter-target="updates" data-category="2016">
+                        <div class="timeline-thumb">
+                            <img src="images/updates/Space-Taft-February-2016.jpg" width="200" height="150" alt="Construction Update February 2016" />
+                        </div>
+                        <div class="timeline-body">
+                            <div class="timeline-date-row">
+                                <span class="timeline-date-badge">February 2016</span>
+                                <span class="timeline-milestone-num">Milestone 02 · Podium Parking &amp; MEP</span>
+                            </div>
+                            <h3>Construction Update &mdash; February 2016</h3>
+                            <p>Two-level parking lot structural completion with painted hazard column striping, vehicular ramp surfacing, and overhead fire/plumbing pipework.</p>
+                        </div>
+                        <div class="timeline-actions">
+                            <button type="button" class="btn btn-primary btn-sm"
+                                data-pdf-preview
+                                data-pdf-available="false"
+                                data-pdf-url="assets/space-taft-construction-update-February-2016.pdf"
+                                data-pdf-title="Construction Update"
+                                data-pdf-date="February 2016"
+                                data-pdf-thumb="images/updates/Space-Taft-February-2016.jpg"
+                                data-pdf-desc="Progress bulletin detailing podium parking deck works, column safety markings, and overhead MEP piping.">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" /><circle cx="12" cy="12" r="3" /></svg>
+                                <span>Quick Preview</span>
+                            </button>
+                            <a href="assets/space-taft-construction-update-February-2016.pdf" download class="btn btn-outline btn-sm">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" /></svg>
+                                <span>Download PDF</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 7. August 2015 -->
+                    <article class="timeline-card" data-filter-target="updates" data-category="2015">
+                        <div class="timeline-thumb">
+                            <img src="images/updates/Space-Taft-August-2015.jpg" width="199" height="150" alt="Construction Update August 2015" />
+                        </div>
+                        <div class="timeline-body">
+                            <div class="timeline-date-row">
+                                <span class="timeline-date-badge">August 2015</span>
+                                <span class="timeline-milestone-num">Milestone 01 · High-Rise Superstructure</span>
+                            </div>
+                            <h3>Construction Update &mdash; August 2015</h3>
+                            <p>Full-scale vertical reinforced concrete structural framing rising along Taft Avenue with perimeter safety netting installed across residential levels.</p>
+                        </div>
+                        <div class="timeline-actions">
+                            <button type="button" class="btn btn-primary btn-sm"
+                                data-pdf-preview
+                                data-pdf-available="false"
+                                data-pdf-url="assets/space-taft-construction-update-August-2015.pdf"
+                                data-pdf-title="Construction Update"
+                                data-pdf-date="August 2015"
+                                data-pdf-thumb="images/updates/Space-Taft-August-2015.jpg"
+                                data-pdf-desc="Progress bulletin capturing the vertical reinforced concrete superstructure and exterior safety netting.">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" /><circle cx="12" cy="12" r="3" /></svg>
+                                <span>Quick Preview</span>
+                            </button>
+                            <a href="assets/space-taft-construction-update-August-2015.pdf" download class="btn btn-outline btn-sm">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" /></svg>
+                                <span>Download PDF</span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer class="main-footer">
-        <div class="footer-content">
-            <div class="footer-contact">
-                <h4>Contact Details</h4>
-                <p><strong>Phone:</strong> +63 2 521 5717</p>
-                <p><strong>Address:</strong> 1952 Taft Avenue, Malate, Manila, Philippines</p>
+    <!-- In-Page PDF Quick-Preview Modal -->
+    <div id="pdf-preview-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="pdf-modal-title">
+        <div class="modal-dialog">
+            <div class="modal-toolbar">
+                <h3 id="pdf-modal-title" class="modal-title">Construction Update</h3>
+                <div class="modal-controls">
+                    <a id="pdf-modal-download" href="assets/space-taft-construction-update-May-2017.pdf" download class="btn btn-primary btn-sm">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" /></svg>
+                        <span>Direct Download</span>
+                    </a>
+                    <button type="button" id="pdf-modal-close" class="modal-ctrl-btn" aria-label="Close document preview">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" /></svg>
+                    </button>
+                </div>
             </div>
+            <div id="pdf-modal-body" class="pdf-modal-body"></div>
         </div>
-        <div class="footer-bottom">
-            <p class="footer-copyright">©2025 Pacific Avelex. All rights reserved.</p>
-            <p class="footer-credit">Developed by Antonio III Buenafe
-                <br><br> ADVISORY: This is only a speculative redesign created for educational and portfolio purposes. It is not affiliated with or endorsed by Pacific Avelex.
-            </p>
-             <p class="disclaimer-text">
-                
-            </p>
+    </div>
+
+    <!-- Collapsible Speculative Redesign Portfolio Pill -->
+    <aside id="portfolio-pill" class="portfolio-pill" aria-label="Portfolio Redesign Notice">
+        <div class="portfolio-pill-panel">
+            <strong>Speculative Portfolio Redesign</strong>
+            <p>Developed by Antonio III Buenafe. Created strictly for educational and UI/UX portfolio purposes—not affiliated with or endorsed by Pacific Avelex.</p>
+        </div>
+        <button type="button" id="portfolio-pill-trigger" class="portfolio-pill-trigger" aria-expanded="false">
+            <span class="portfolio-pill-dot" aria-hidden="true"></span>
+            <span>Speculative Redesign</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 15l-6-6-6 6" />
+            </svg>
+        </button>
+    </aside>
+
+    <!-- Global Architectural Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand-plaque">
+                        <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" />
+                    </div>
+                    <p class="footer-tagline">
+                        Space Taft is a 28-storey condormitel along Taft Avenue upgrading urban living for students, health workers, and young professionals.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="space-taft.html">Space Taft Details</a></li>
+                        <li><a href="updates.html">Construction Updates</a></li>
+                        <li><a href="downloads.html">Document Vault</a></li>
+                        <li><a href="contact.html">Contact &amp; Leasing</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Contact Details</h3>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-5.2-7-11a7 7 0 1114 0c0 5.8-7 11-7 11z" /><circle cx="12" cy="10" r="2.5" /></svg>
+                            <span>1952 Taft Avenue, Malate, Manila, Philippines</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 16.92z" /></svg>
+                            <a href="tel:+6325215717">+63 2 521 5717</a>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path stroke-linecap="round" stroke-linejoin="round" d="M3 7l9 6 9-6" /></svg>
+                            <a href="mailto:info@spacetaft.com">info@spacetaft.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy;2026 Pacific Avelex. All rights reserved.</p>
+                <p class="footer-advisory">
+                    Developed by Antonio III Buenafe &mdash; ADVISORY: This is only a speculative redesign created for educational and portfolio purposes. It is not affiliated with or endorsed by Pacific Avelex.
+                </p>
+            </div>
         </div>
     </footer>
 

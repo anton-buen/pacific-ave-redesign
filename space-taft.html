@@ -3,206 +3,780 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>SPACE TAFT - Details</title>
+    <meta name="description" content="Explore Space Taft's tower plan, 14 building features, typical floor plan, 17–20sqm condormitel units, and commercial retail spaces." />
+    <title>Space Taft Details — Plans, Amenities &amp; Units | Pacific Avelex</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231A246B'/%3E%3Crect x='7' y='7' width='13' height='13' fill='none' stroke='%23C0A585' stroke-width='2.5'/%3E%3Crect x='13' y='13' width='12' height='12' fill='none' stroke='%23EFE6BD' stroke-width='2'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <header class="main-header">
-        <nav class="main-nav">
-            <a href="index.html" class="logo">
-                     <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" class="logo-img"/>
+    <!-- Global Sticky Glassmorphic Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand-link" aria-label="Pacific Avelex — Space Taft Home">
+                <span class="brand-logo-wrap">
+                    <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" class="brand-logo-img" />
+                </span>
+                <span class="brand-wordmark">
+                    <span class="brand-wordmark-title">Space Taft</span>
+                    <span class="brand-wordmark-sub">1952 Taft Ave · Manila</span>
+                </span>
             </a>
-            <ul class="nav-links">
-                <li><a href="index.html"  class="{% if page.url == '/' %}active{% endif %}">HOME</a></li>
-                <li><a href="space-taft.html"  class="logo-text active">SPACE TAFT</a></li>
-                <li><a href="updates.html" class="{% if page.url contains 'updates' %}active{% endif %}">UPDATES</a></li>
-                <li><a href="downloads.html" class="{% if page.url contains 'downloads' %}active{% endif %}">DOWNLOADS</a></li>
-                <li><a href="contact.html" class="{% if page.url contains 'contact' %}active{% endif %}">CONTACT</a></li>
-            </ul>
-        </nav>
-        <div class="header-blue-line"></div>
+
+            <nav class="primary-nav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="space-taft.html" class="nav-link active" aria-current="page">Space Taft</a></li>
+                    <li><a href="updates.html" class="nav-link">Updates</a></li>
+                    <li><a href="downloads.html" class="nav-link">Downloads</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="contact.html" class="btn btn-primary header-cta">
+                    <span>Inquire Now</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h11" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div class="scroll-progress" aria-hidden="true"></div>
     </header>
 
-    <main>
-        <section class="page-header themed-section">
-            <div class="section-container">
-                <h1 class="gradient-text">Space Taft Details</h1>
-                <p class="section-intro">Explore the features, floor plans, and amenities of Space Taft.</p>
-            </div>
-        </section>
-
-        <nav class="sub-nav">
-            <a href="#tower-plan">Tower Plan</a>
-            <a href="#building-features">Building Features</a>
-            <a href="#floor-plan">Typical Floor Plan</a>
-            <a href="#location">Location</a>
-            <a href="#units">Units</a>
-            <a href="#retail-shops">Retail Shops</a>
-        </nav>
-
-        <section id="tower-plan" class="detail-section">
-            <div class="section-container">
-                <h2>Tower Plan</h2>
-                <div class="content-block">
-                    <p class="disclaimer-text">The information in this material is for identification and reference purposes only and does not authorize any person to render any representation or warranty regarding this project.</p>
-                    <div class="tower-plan-gallery">
-                        <a href="images/space-taft-tower-plan.jpg" target="_blank">
-                            <img src="images/space-taft-tower-plan517x399.jpg" alt="Tower Plan" width="516" height="399"/>
-                        </a>
-                    </div>
-                    <p>Click the image to view a larger version of the Tower Plan.</p>
-                </div>
-            </div>
-        </section>
-            <section id="building-features" class="detail-section">
-              
-<div class="building-features section-container">
-    <h2>Building Features</h2>
-    <div class="gallery-container">
-        <div class="gallery-main">
-            <img id="main-feature-img" src="images/space-taft-gym.jpg" alt="Gym" />
-            <p id="main-feature-title">Gym</p>
+    <!-- Full-Screen Animated Mobile Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site Navigation">
+        <div class="mobile-drawer-top">
+            <a href="index.html" class="brand-link">
+                <span class="brand-logo-wrap">
+                    <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" class="brand-logo-img" />
+                </span>
+                <span class="brand-wordmark" style="display:flex;">
+                    <span class="brand-wordmark-title">Space Taft</span>
+                    <span class="brand-wordmark-sub">Pacific Avelex</span>
+                </span>
+            </a>
+            <button type="button" id="mobile-drawer-close" class="mobile-drawer-close" aria-label="Close navigation menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" />
+                </svg>
+            </button>
         </div>
 
-        <div class="gallery-sidebar">
-            <img class="thumbnail active" src="images/space-taft-gym.jpg" alt="Gym" data-title="Gym" />
-            <img class="thumbnail" src="images/space-taft-pool.jpg" alt="Pool" data-title="Swimming Pool" />
-            <img class="thumbnail" src="images/space-taft-commercial-lobby.jpg" alt="Lobby" data-title="Lobby" />
-            <img class="thumbnail" src="images/space-taft-room.jpg" alt="Room" data-title="Sample Unit" />
+        <ul class="mobile-drawer-nav">
+            <li><a href="index.html" class="mobile-drawer-link"><span>Home</span><span class="mono-label">01</span></a></li>
+            <li><a href="space-taft.html" class="mobile-drawer-link active"><span>Space Taft</span><span class="mono-label">02</span></a></li>
+            <li><a href="updates.html" class="mobile-drawer-link"><span>Updates</span><span class="mono-label">03</span></a></li>
+            <li><a href="downloads.html" class="mobile-drawer-link"><span>Downloads</span><span class="mono-label">04</span></a></li>
+            <li><a href="contact.html" class="mobile-drawer-link"><span>Contact</span><span class="mono-label">05</span></a></li>
+        </ul>
+
+        <div class="mobile-drawer-footer">
+            <div class="mobile-drawer-meta">
+                <strong>1952 Taft Avenue, Malate, Manila</strong>
+                <span>+63 2 521 5717 · info@spacetaft.com</span>
+            </div>
+            <a href="contact.html" class="btn btn-primary">Schedule a Viewing</a>
         </div>
     </div>
-</div>
-                   <div class="features-list-grid">
-                        <div class="features-list-grid">
-                            <div class="feature-item">
-                                <h3>&#x1F6A1; Three (3) Elevators</h3>
-                            </div>
-                            <div class="feature-item">
-                                <h3>&#x1F697; 2-Level Parking Lot</h3>
-                            </div>
-                            <div class="feature-item">
-                                <h3>&#x1F3D5;&#xFE0F; Amenity Deck @ the 5th Floor</h3>
-                            </div>
-                            <div class="feature-item">
-                                <h3>&#x1F3EA; Retail Stores @ the Ground Floor and Mezzanine Floor</h3>
-                            </div>
-                            <div class="feature-item">
-                                <h3>&#x1F52E; CCTV system for common areas</h3>
-                            </div>
-                            <div class="feature-item">
-                                <h3>&#x1F512; 24-hour Security</h3>
-                            </div>
-                            <div class="feature-item">
-                                <h3>&#x1F525; Fully-automated Fire and Smoke Detection System</h3>
-                            </div>
-                            <div class="feature-item">
-                                <h3>&#x1F5D1;&#xFE0F; Centralized Garbage Collection System</h3>
-                            </div>
-                            <div class="feature-item">
-                                <h3>&#x1F4FA; Cable TV Provision</h3>
-                            </div>
-                            <div class="feature-item">
-                                <h3>&#x1F510; Secure premises with Digital Lock access system for all unit owners</h3>
-                            </div>
-                            <div class="feature-item">
-                                <h3>&#x1F3A4; Function Hall and Study Hall</h3>
-                            </div>
-                            <div class="feature-item">
-                                <h3>&#x1F3CB;&#xFE0F; Active Gym</h3>
-                            </div>
-                            <div class="feature-item">
-                                <h3>&#x1F3CA;&#xFE0F; Swimming Pool</h3>
-                            </div>
-                            <div class="feature-item">
-                                <h3>&#x1F4F6; WI-FI provision in All Floors</h3>
-                            </div>
-                        </div>
-                </div>
-            </section>
-        </section>
 
-        <section id="floor-plan" class="detail-section">
-            <div class="section-container">
-                <h2>Typical Floor Plan</h2>
-                <div class="content-block">
-                    <p class="disclaimer-text">The information in this material is for identification and reference purposes only and does not authorize any person to render any representation or warranty regarding this project.</p>
-                    <a href="images/fp_taft.png" target="_blank">
-                        <img src="images/fp_taft432x426.png" alt="Typical Floor Plan" />
-                    </a>
-                    <p>Click the image to view a larger version of the floor plan.</p>
+    <main id="main-content">
+        <!-- Editorial Page Hero -->
+        <section class="page-hero">
+            <div class="container page-hero-inner">
+                <div class="page-hero-copy">
+                    <span class="eyebrow">Architectural Dossier</span>
+                    <h1>Space Taft <span class="serif-accent">Details</span></h1>
+                    <p>Explore the features, floor plans, and amenities of Space Taft.</p>
                 </div>
-            </div>
-        </section>
-
-        <section id="location" class="detail-section themed-section">
-            <div class="section-container">
-                <h2>Location</h2>
-                <div class="content-block">
-                    <p class="disclaimer-text">The information in this material is for identification and reference purposes only and does not authorize any person to render any representation or warranty regarding this project.</p>
-                    
-                    <div class="google-map">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.3276662703816!2d120.99343947476839!3d14.577549776999251!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c99e909565f1%3A0xc3f17387a6df1f52!2s1952%20Taft%20Ave%2C%20Malate%2C%20Manila%2C%201004%20Metro%20Manila%2C%20Philippines!5e0!3m2!1sen!2sus!4v1726857185012!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <div class="page-hero-meta">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4" />
+                    </svg>
+                    <div>
+                        <span class="mono-label" style="display:block; color: var(--navy-deep);">20 Units / Floor</span>
+                        <span style="font-size: 0.82rem; color: var(--ink-muted);">Click any blueprint to zoom &amp; pan</span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="units" class="detail-section">
-            <div class="section-container">
-                <h2>Units</h2>
-                <p class="disclaimer-text">The information in this material is for identification and reference purposes only and does not authorize any person to render any representation or warranty regarding this project.</p>
-                <div class="units-grid">
-                    <div class="unit-card" id="unit-17sqm">
-                        <img src="images/space-taf-unit-15sqm%20(icon).jpg" alt="17sqm Unit" />
-                        <h3>17sqm</h3>
-                        <p>This is a 17 sqm condormitel. It has 3 beds, Kitchen, Toilet and Bath, Closet and Study Table.</p>
-                        </div>
-                    <div class="unit-card" id="unit-19sqm">
-                        <img src="images/space-taft-unit-18sqm%20(icon).jpg" alt="19sqm Unit" />
-                        <h3>19sqm</h3>
-                        <p>This is a 19 sqm condormitel. It has 4 beds, Kitchen, Toilet and Bath, Closet and Study Table.</p>
-                        </div>
-                    <div class="unit-card" id="unit-20sqm">
-                        <img src="images/space-taft-unit-19sqm%20(icon).jpg" alt="20sqm Unit" />
-                        <h3>20sqm</h3>
-                        <p>This is an 20 sqm condormitel. It has 4 beds, Kitchen, Toilet and Bath, Closet and Study Table.</p>
-                        </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="retail-shops" class="detail-section themed-section">
-            <div class="section-container">
-                <h2>Retail Shops</h2>
-                <div class="content-block">
-                    <p class="disclaimer-text">The developer reserves the right to change, alter and or improve specifications and details appearing herein without prior notice. The information in this material is for identification and reference purposes only and does not authorize any person to render any reproduction or warranty regarding the project.</p>
-                    <div class="retail-gallery">
-                        <img src="images/space-taft-commercial-lobbyRENT.jpg" alt="Commercial Lobby - For Rent" />
-                        <img src="images/space-taft-commercial-lobbySALE.jpg" alt="Commercial Lobby - For Sale" />
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer class="main-footer">
-        <div class="footer-content">
-            <div class="footer-contact">
-                <h4>Contact Details</h4>
-                <p><strong>Phone:</strong> +63 2 521 5717</p>
-                <p><strong>Address:</strong> 1952 Taft Avenue, Malate, Manila, Philippines</p>
+        <!-- Floating Sticky Pill Sub-Navigation with Active Scroll-Spy -->
+        <div class="sub-nav-wrap">
+            <div class="container">
+                <nav class="sub-nav-bar" aria-label="Property Section Navigation">
+                    <a href="#tower-plan" class="sub-nav-pill is-active">Tower Plan</a>
+                    <a href="#building-features" class="sub-nav-pill">Building Features</a>
+                    <a href="#floor-plan" class="sub-nav-pill">Typical Floor Plan</a>
+                    <a href="#location" class="sub-nav-pill">Location</a>
+                    <a href="#units" class="sub-nav-pill">Units</a>
+                    <a href="#retail-shops" class="sub-nav-pill">Retail Shops</a>
+                </nav>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p class="footer-copyright">©2025 Pacific Avelex. All rights reserved.</p>
-            <p class="footer-credit">Developed by Antonio III Buenafe
-                                <br><br> ADVISORY: This is only a speculative redesign created for educational and portfolio purposes. It is not affiliated with or endorsed by Pacific Avelex.
-            </p>
+
+        <!-- 1. Tower Plan -->
+        <section id="tower-plan" class="section-pad" aria-labelledby="tower-plan-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Vertical Stacking</span>
+                    <h2 id="tower-plan-heading" class="section-title">Tower <span class="serif-accent">Plan</span></h2>
+                </div>
+
+                <div class="disclaimer-banner">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path stroke-linecap="round" d="M12 8h.01M12 11v5" /></svg>
+                    <p>The information in this material is for identification and reference purposes only and does not authorize any person to render any representation or warranty regarding this project.</p>
+                </div>
+
+                <div class="blueprint-grid">
+                    <div class="blueprint-plate">
+                        <a href="images/space-taft-tower-plan.jpg" class="blueprint-trigger" data-lightbox-src="images/space-taft-tower-plan.jpg" data-lightbox-title="Tower Plan — Vertical Elevation &amp; Zoning">
+                            <img src="images/space-taft-tower-plan517x399.jpg" alt="Tower Plan" width="516" height="399" />
+                            <span class="blueprint-zoom-Chip">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path stroke-linecap="round" d="M21 21l-4.35-4.35M11 8v6M8 11h6" /></svg>
+                                <span>Inspect Blueprint</span>
+                            </span>
+                        </a>
+                        <div class="blueprint-plate-footer">
+                            <span>Click the image to inspect the high-resolution Tower Plan with zoom &amp; pan.</span>
+                            <span class="mono-label">Elevation</span>
+                        </div>
+                    </div>
+
+                    <div class="stacking-schedule">
+                        <span class="mono-label" style="color: var(--sandstone-deep); display:block; margin-bottom: 0.35rem;">Verified Elevation Zones</span>
+                        <h3>Building Zone Schedule</h3>
+                        <ul class="stacking-list">
+                            <li class="stacking-row">
+                                <strong>28TH &ndash; 30TH FLOOR</strong>
+                                <span>Sold</span>
+                            </li>
+                            <li class="stacking-row">
+                                <strong>6TH &ndash; 27TH FLOOR</strong>
+                                <span>Dormitory Levels</span>
+                            </li>
+                            <li class="stacking-row">
+                                <strong>5TH FLOOR</strong>
+                                <span>Amenity Deck (w/ 14 Dormitory Units)</span>
+                            </li>
+                            <li class="stacking-row">
+                                <strong>PARKING PODIUM</strong>
+                                <span>2-Level Parking Lot</span>
+                            </li>
+                            <li class="stacking-row">
+                                <strong>MEZZANINE FLOOR</strong>
+                                <span>Retail Spaces</span>
+                            </li>
+                            <li class="stacking-row">
+                                <strong>GROUND FLOOR</strong>
+                                <span>Lobby &amp; Retail Spaces</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Building Features -->
+        <section id="building-features" class="section-pad surface-warm" aria-labelledby="building-features-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Amenities &amp; Engineering</span>
+                    <h2 id="building-features-heading" class="section-title">Building <span class="serif-accent">Features</span></h2>
+                </div>
+
+                <!-- Smooth Crossfade Gallery -->
+                <div class="features-showcase">
+                    <div class="feature-stage">
+                        <img id="main-feature-img" src="images/space-taft-gym.jpg" width="605" height="360" alt="Gym" />
+                        <div class="feature-stage-bar">
+                            <p id="main-feature-title" class="feature-stage-title">Gym</p>
+                            <span id="main-feature-count" class="feature-stage-count">01 / 04</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-thumb-list" role="tablist" aria-label="Building Feature Perspectives">
+                        <button type="button" class="feature-thumb-btn is-active" role="tab" aria-selected="true" data-src="images/space-taft-gym.jpg" data-title="Gym">
+                            <img src="images/space-taft-gym.jpg" alt="Gym thumbnail" width="72" height="52" />
+                            <span class="feature-thumb-meta">
+                                <strong>Gym</strong>
+                                <span>5th Floor Wellness</span>
+                            </span>
+                        </button>
+                        <button type="button" class="feature-thumb-btn" role="tab" aria-selected="false" data-src="images/space-taft-pool.jpg" data-title="Swimming Pool">
+                            <img src="images/space-taft-pool.jpg" alt="Swimming Pool thumbnail" width="72" height="52" />
+                            <span class="feature-thumb-meta">
+                                <strong>Swimming Pool</strong>
+                                <span>Open-Air Deck</span>
+                            </span>
+                        </button>
+                        <button type="button" class="feature-thumb-btn" role="tab" aria-selected="false" data-src="images/space-taft-commercial-lobby.jpg" data-title="Lobby">
+                            <img src="images/space-taft-commercial-lobby.jpg" alt="Lobby thumbnail" width="72" height="52" />
+                            <span class="feature-thumb-meta">
+                                <strong>Lobby</strong>
+                                <span>Ground &amp; Mezzanine</span>
+                            </span>
+                        </button>
+                        <button type="button" class="feature-thumb-btn" role="tab" aria-selected="false" data-src="images/space-taft-room.jpg" data-title="Sample Unit">
+                            <img src="images/space-taft-room.jpg" alt="Sample Unit thumbnail" width="72" height="52" />
+                            <span class="feature-thumb-meta">
+                                <strong>Sample Unit</strong>
+                                <span>Condormitel Interior</span>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Categorized 14-Feature Grid (Crisp Monochrome SVGs) -->
+                <div class="filter-pills" data-filter-group="bldg-features" role="group" aria-label="Filter Building Features">
+                    <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">
+                        <span>All Features</span>
+                        <span class="filter-pill-count">14</span>
+                    </button>
+                    <button type="button" class="filter-pill" data-filter="access" aria-pressed="false">
+                        <span>Access &amp; Retail</span>
+                        <span class="filter-pill-count">4</span>
+                    </button>
+                    <button type="button" class="filter-pill" data-filter="safety" aria-pressed="false">
+                        <span>Safety &amp; Security</span>
+                        <span class="filter-pill-count">4</span>
+                    </button>
+                    <button type="button" class="filter-pill" data-filter="lifestyle" aria-pressed="false">
+                        <span>Lifestyle &amp; Study</span>
+                        <span class="filter-pill-count">3</span>
+                    </button>
+                    <button type="button" class="filter-pill" data-filter="utilities" aria-pressed="false">
+                        <span>Utilities</span>
+                        <span class="filter-pill-count">3</span>
+                    </button>
+                </div>
+
+                <div class="features-14-grid">
+                    <div class="feature-spec-card" data-filter-target="bldg-features" data-category="access">
+                        <span class="feature-spec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2" /><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M8 9l2-2 2 2M14 15l2 2 2-2" /></svg>
+                        </span>
+                        <div>
+                            <h3>Three (3) Elevators</h3>
+                            <span class="feature-spec-cat">Access &amp; Retail</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-spec-card" data-filter-target="bldg-features" data-category="access">
+                        <span class="feature-spec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M5 17h14v-5l-2-5H7L5 12v5z" /><circle cx="7.5" cy="17" r="1.5" /><circle cx="16.5" cy="17" r="1.5" /></svg>
+                        </span>
+                        <div>
+                            <h3>2-Level Parking Lot</h3>
+                            <span class="feature-spec-cat">Access &amp; Retail</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-spec-card" data-filter-target="bldg-features" data-category="access">
+                        <span class="feature-spec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M3 20h18M6 20V9l6-5 6 5v11M9 14h6" /></svg>
+                        </span>
+                        <div>
+                            <h3>Amenity Deck @ the 5th Floor</h3>
+                            <span class="feature-spec-cat">Access &amp; Retail</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-spec-card" data-filter-target="bldg-features" data-category="access">
+                        <span class="feature-spec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9l1.5-5h15L21 9M4 9v11h16V9M9 20v-6h6v6" /></svg>
+                        </span>
+                        <div>
+                            <h3>Retail Stores @ the Ground Floor and Mezzanine Floor</h3>
+                            <span class="feature-spec-cat">Access &amp; Retail</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-spec-card" data-filter-target="bldg-features" data-category="safety">
+                        <span class="feature-spec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M2 8l13-3 4 6-11 3-6-6zM11 14v5h7" /></svg>
+                        </span>
+                        <div>
+                            <h3>CCTV system for common areas</h3>
+                            <span class="feature-spec-cat">Safety &amp; Security</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-spec-card" data-filter-target="bldg-features" data-category="safety">
+                        <span class="feature-spec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg>
+                        </span>
+                        <div>
+                            <h3>24-hour Security</h3>
+                            <span class="feature-spec-cat">Safety &amp; Security</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-spec-card" data-filter-target="bldg-features" data-category="safety">
+                        <span class="feature-spec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3c2.5 3.5 5 6.2 5 9.5a5 5 0 11-10 0C7 9.2 9.5 6.5 12 3z" /></svg>
+                        </span>
+                        <div>
+                            <h3>Fully-automated Fire and Smoke Detection System</h3>
+                            <span class="feature-spec-cat">Safety &amp; Security</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-spec-card" data-filter-target="bldg-features" data-category="utilities">
+                        <span class="feature-spec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13" /></svg>
+                        </span>
+                        <div>
+                            <h3>Centralized Garbage Collection System</h3>
+                            <span class="feature-spec-cat">Utilities</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-spec-card" data-filter-target="bldg-features" data-category="utilities">
+                        <span class="feature-spec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="18" height="12" rx="2" /><path stroke-linecap="round" stroke-linejoin="round" d="M8 21h8M12 18v3" /></svg>
+                        </span>
+                        <div>
+                            <h3>Cable TV Provision</h3>
+                            <span class="feature-spec-cat">Utilities</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-spec-card" data-filter-target="bldg-features" data-category="safety">
+                        <span class="feature-spec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="10" rx="2" /><path stroke-linecap="round" stroke-linejoin="round" d="M8 11V7a4 4 0 118 0v4M12 15v2" /></svg>
+                        </span>
+                        <div>
+                            <h3>Secure premises with Digital Lock access system for all unit owners</h3>
+                            <span class="feature-spec-cat">Safety &amp; Security</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-spec-card" data-filter-target="bldg-features" data-category="lifestyle">
+                        <span class="feature-spec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M4 19.5A2.5 2.5 0 016.5 17H20M4 19.5A2.5 2.5 0 006.5 22H20V2H6.5A2.5 2.5 0 004 4.5v15z" /></svg>
+                        </span>
+                        <div>
+                            <h3>Function Hall and Study Hall</h3>
+                            <span class="feature-spec-cat">Lifestyle &amp; Study</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-spec-card" data-filter-target="bldg-features" data-category="lifestyle">
+                        <span class="feature-spec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11" /></svg>
+                        </span>
+                        <div>
+                            <h3>Active Gym</h3>
+                            <span class="feature-spec-cat">Lifestyle &amp; Study</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-spec-card" data-filter-target="bldg-features" data-category="lifestyle">
+                        <span class="feature-spec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M2 16c1.5 0 2.2-1 3.5-1s2 1 3.5 1 2.2-1 3.5-1 2 1 3.5 1 2.2-1 3.5-1 2 .8 2.5 1M2 20c1.5 0 2.2-1 3.5-1s2 1 3.5 1 2.2-1 3.5-1 2 1 3.5 1 2.2-1 3.5-1 2 .8 2.5 1" /></svg>
+                        </span>
+                        <div>
+                            <h3>Swimming Pool</h3>
+                            <span class="feature-spec-cat">Lifestyle &amp; Study</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-spec-card" data-filter-target="bldg-features" data-category="utilities">
+                        <span class="feature-spec-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12.55a11 11 0 0114.08 0M1.42 9a16 16 0 0121.16 0M8.53 16.11a6 6 0 016.95 0M12 20h.01" /></svg>
+                        </span>
+                        <div>
+                            <h3>WI-FI provision in All Floors</h3>
+                            <span class="feature-spec-cat">Utilities</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Typical Floor Plan -->
+        <section id="floor-plan" class="section-pad" aria-labelledby="floor-plan-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Corridor &amp; Orientation</span>
+                    <h2 id="floor-plan-heading" class="section-title">Typical <span class="serif-accent">Floor Plan</span></h2>
+                </div>
+
+                <div class="disclaimer-banner">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path stroke-linecap="round" d="M12 8h.01M12 11v5" /></svg>
+                    <p>The information in this material is for identification and reference purposes only and does not authorize any person to render any representation or warranty regarding this project.</p>
+                </div>
+
+                <div class="blueprint-grid">
+                    <div class="blueprint-plate">
+                        <a href="images/fp_taft.png" class="blueprint-trigger" data-lightbox-src="images/fp_taft.png" data-lightbox-title="Typical Floor Plan — Units A to T &amp; Directional Bearings">
+                            <img src="images/fp_taft432x426.png" alt="Typical Floor Plan" width="431" height="426" />
+                            <span class="blueprint-zoom-Chip">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path stroke-linecap="round" d="M21 21l-4.35-4.35M11 8v6M8 11h6" /></svg>
+                                <span>Inspect Floor Plan</span>
+                            </span>
+                        </a>
+                        <div class="blueprint-plate-footer">
+                            <span>Click the image to inspect unit positions and compass bearings in detail.</span>
+                            <span class="mono-label">Units A &ndash; T</span>
+                        </div>
+                    </div>
+
+                    <div class="stacking-schedule">
+                        <span class="mono-label" style="color: var(--sandstone-deep); display:block; margin-bottom: 0.35rem;">Verified Plan Legend</span>
+                        <h3>Typical Floor Plate Breakdown</h3>
+                        <ul class="stacking-list">
+                            <li class="stacking-row">
+                                <strong>TOTAL UNITS / FLOOR</strong>
+                                <span>20 units (A &ndash; T)</span>
+                            </li>
+                            <li class="stacking-row">
+                                <strong>15SQM</strong>
+                                <span>16 units</span>
+                            </li>
+                            <li class="stacking-row">
+                                <strong>19SQM</strong>
+                                <span>2 units (O, P)</span>
+                            </li>
+                            <li class="stacking-row">
+                                <strong>18SQM</strong>
+                                <span>2 units (I, J)</span>
+                            </li>
+                            <li class="stacking-row">
+                                <strong>ORIENTATION VIEWS</strong>
+                                <span>Paco Park / Sta. Ana · Pasay City · Manila Bay · Intramuros</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Location -->
+        <section id="location" class="section-pad surface-warm" aria-labelledby="detail-location-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Taft Avenue Address</span>
+                    <h2 id="detail-location-heading" class="section-title">Strategic <span class="serif-accent">Location</span></h2>
+                </div>
+
+                <div class="disclaimer-banner">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path stroke-linecap="round" d="M12 8h.01M12 11v5" /></svg>
+                    <p>The information in this material is for identification and reference purposes only and does not authorize any person to render any representation or warranty regarding this project.</p>
+                </div>
+
+                <div class="map-card">
+                    <div class="map-frame">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.3276662703816!2d120.99343947476839!3d14.577549776999251!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c99e909565f1%3A0xc3f17387a6df1f52!2s1952%20Taft%20Ave%2C%20Malate%2C%20Manila%2C%201004%20Metro%20Manila%2C%20Philippines!5e0!3m2!1sen!2sus!4v1726857185012!5m2!1sen!2sus" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Space Taft Google Map"></iframe>
+                    </div>
+                    <div class="map-card-footer">
+                        <span><strong>1952 Taft Avenue, Malate, Manila, Philippines</strong> &mdash; Near LRT-1 Vito Cruz, DLSU, UP Manila &amp; PGH</span>
+                        <a href="contact.html" class="btn btn-outline btn-sm">Schedule Site Visit</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Interactive Units Explorer + Side-by-Side Comparison -->
+        <section id="units" class="section-pad" aria-labelledby="units-heading">
+            <div class="container">
+                <div class="units-toolbar">
+                    <div>
+                        <span class="eyebrow">Residential Configurations</span>
+                        <h2 id="units-heading" class="section-title" style="margin-bottom:0.35rem;">Condormitel <span class="serif-accent">Units</span></h2>
+                    </div>
+                    <button type="button" id="compare-all-btn" class="btn btn-outline btn-sm">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3H5a2 2 0 00-2 2v14a2 2 0 002 2h4M15 3h4a2 2 0 012 2v14a2 2 0 01-2 2h-4M12 3v18" /></svg>
+                        <span>Compare All 3 Units</span>
+                    </button>
+                </div>
+
+                <div class="disclaimer-banner">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path stroke-linecap="round" d="M12 8h.01M12 11v5" /></svg>
+                    <p>The information in this material is for identification and reference purposes only and does not authorize any person to render any representation or warranty regarding this project.</p>
+                </div>
+
+                <div class="units-cards-grid">
+                    <!-- 17sqm Unit -->
+                    <article class="unit-explorer-card" id="unit-17sqm">
+                        <div>
+                            <div class="unit-media-mat">
+                                <span class="unit-badge">Type A · Compact</span>
+                                <img src="images/space-taf-unit-15sqm%20(icon).jpg" width="200" height="117" alt="17sqm Unit" />
+                            </div>
+                            <div style="margin-top: 1.15rem;">
+                                <div class="unit-header-row">
+                                    <h3>17sqm</h3>
+                                    <span class="unit-beds-pill">3 Beds</span>
+                                </div>
+                                <p class="unit-desc">This is a 17 sqm condormitel. It has 3 beds, Kitchen, Toilet and Bath, Closet and Study Table.</p>
+                                <div class="unit-fixtures">
+                                    <span class="unit-fixture-chip">3 Beds</span>
+                                    <span class="unit-fixture-chip">Kitchen</span>
+                                    <span class="unit-fixture-chip">Toilet &amp; Bath</span>
+                                    <span class="unit-fixture-chip">Closet</span>
+                                    <span class="unit-fixture-chip">Study Table</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="unit-card-actions">
+                            <a href="contact.html?unit=17sqm" class="btn btn-primary btn-sm">Inquire About Unit</a>
+                            <button type="button" class="compare-toggle-btn" data-unit-id="17sqm" aria-pressed="false">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14" /></svg>
+                                <span class="compare-btn-label">Compare</span>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- 19sqm Unit -->
+                    <article class="unit-explorer-card" id="unit-19sqm">
+                        <div>
+                            <div class="unit-media-mat">
+                                <span class="unit-badge">Type B · Quad</span>
+                                <img src="images/space-taft-unit-18sqm%20(icon).jpg" width="200" height="117" alt="19sqm Unit" />
+                            </div>
+                            <div style="margin-top: 1.15rem;">
+                                <div class="unit-header-row">
+                                    <h3>19sqm</h3>
+                                    <span class="unit-beds-pill">4 Beds</span>
+                                </div>
+                                <p class="unit-desc">This is a 19 sqm condormitel. It has 4 beds, Kitchen, Toilet and Bath, Closet and Study Table.</p>
+                                <div class="unit-fixtures">
+                                    <span class="unit-fixture-chip">4 Beds</span>
+                                    <span class="unit-fixture-chip">Kitchen</span>
+                                    <span class="unit-fixture-chip">Toilet &amp; Bath</span>
+                                    <span class="unit-fixture-chip">Closet</span>
+                                    <span class="unit-fixture-chip">Study Table</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="unit-card-actions">
+                            <a href="contact.html?unit=19sqm" class="btn btn-primary btn-sm">Inquire About Unit</a>
+                            <button type="button" class="compare-toggle-btn" data-unit-id="19sqm" aria-pressed="false">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14" /></svg>
+                                <span class="compare-btn-label">Compare</span>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- 20sqm Unit -->
+                    <article class="unit-explorer-card" id="unit-20sqm">
+                        <div>
+                            <div class="unit-media-mat">
+                                <span class="unit-badge">Type C · Premier Quad</span>
+                                <img src="images/space-taft-unit-19sqm%20(icon).jpg" width="200" height="117" alt="20sqm Unit" />
+                            </div>
+                            <div style="margin-top: 1.15rem;">
+                                <div class="unit-header-row">
+                                    <h3>20sqm</h3>
+                                    <span class="unit-beds-pill">4 Beds</span>
+                                </div>
+                                <p class="unit-desc">This is a 20 sqm condormitel. It has 4 beds, Kitchen, Toilet and Bath, Closet and Study Table.</p>
+                                <div class="unit-fixtures">
+                                    <span class="unit-fixture-chip">4 Beds</span>
+                                    <span class="unit-fixture-chip">Kitchen</span>
+                                    <span class="unit-fixture-chip">Toilet &amp; Bath</span>
+                                    <span class="unit-fixture-chip">Closet</span>
+                                    <span class="unit-fixture-chip">Study Table</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="unit-card-actions">
+                            <a href="contact.html?unit=20sqm" class="btn btn-primary btn-sm">Inquire About Unit</a>
+                            <button type="button" class="compare-toggle-btn" data-unit-id="20sqm" aria-pressed="false">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14" /></svg>
+                                <span class="compare-btn-label">Compare</span>
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Side-by-Side Comparison Matrix -->
+                <div id="unit-compare-drawer" class="unit-compare-drawer" hidden aria-live="polite">
+                    <div class="unit-compare-head">
+                        <div>
+                            <span class="mono-label" style="color: var(--sage-accent);">Side-by-Side Matrix</span>
+                            <h3 style="font-size: 1.25rem;">Unit Configuration Comparison</h3>
+                        </div>
+                        <button type="button" id="compare-clear-btn" class="btn btn-outline btn-sm">Clear Comparison</button>
+                    </div>
+                    <div id="unit-compare-table-wrap" class="unit-compare-table-wrap"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Retail Shops Showcase -->
+        <section id="retail-shops" class="section-pad surface-warm" aria-labelledby="retail-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Ground &amp; Mezzanine Commercial Atrium</span>
+                    <h2 id="retail-heading" class="section-title">Retail <span class="serif-accent">Shops</span></h2>
+                </div>
+
+                <div class="disclaimer-banner">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path stroke-linecap="round" d="M12 8h.01M12 11v5" /></svg>
+                    <p>The developer reserves the right to change, alter and or improve specifications and details appearing herein without prior notice. The information in this material is for identification and reference purposes only and does not authorize any person to render any reproduction or warranty regarding the project.</p>
+                </div>
+
+                <div class="retail-cards-grid">
+                    <!-- For Rent -->
+                    <article class="retail-card">
+                        <div>
+                            <div class="retail-card-head" style="margin-bottom: 1rem;">
+                                <h3 style="font-size: 1.3rem;">Commercial Lobby &mdash; For Rent</h3>
+                                <span class="retail-status-badge">For Rent</span>
+                            </div>
+                            <a href="images/space-taft-commercial-lobbyRENT.jpg" class="retail-board-btn" data-lightbox-src="images/space-taft-commercial-lobbyRENT.jpg" data-lightbox-title="Commercial Lobby — Retail Spaces For Rent">
+                                <img src="images/space-taft-commercial-lobbyRENT.jpg" width="818" height="470" alt="Commercial Lobby - For Rent" />
+                                <span class="blueprint-zoom-Chip">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path stroke-linecap="round" d="M21 21l-4.35-4.35M11 8v6M8 11h6" /></svg>
+                                    <span>Zoom Schedule</span>
+                                </span>
+                            </a>
+                            <div class="retail-schedule-mini" style="margin-top: 1rem;">
+                                <div><strong>C101</strong><span>54.75 sqm</span></div>
+                                <div><strong>C102</strong><span>39.95 sqm</span></div>
+                                <div><strong>C104</strong><span>58.31 sqm</span></div>
+                                <div><strong>M01</strong><span>69.96 sqm</span></div>
+                                <div><strong>M02</strong><span>37.66 sqm</span></div>
+                                <div><strong>M03</strong><span>33.80 sqm</span></div>
+                                <div><strong>M04</strong><span>154.45 sqm</span></div>
+                                <div><strong>Combinable</strong><span>Up to 124.71 sqm</span></div>
+                            </div>
+                        </div>
+                        <a href="contact.html?unit=retail-rent" class="btn btn-primary btn-sm">Inquire Commercial Lease</a>
+                    </article>
+
+                    <!-- For Sale -->
+                    <article class="retail-card">
+                        <div>
+                            <div class="retail-card-head" style="margin-bottom: 1rem;">
+                                <h3 style="font-size: 1.3rem;">Commercial Space &mdash; For Sale</h3>
+                                <span class="retail-status-badge sale">For Sale</span>
+                            </div>
+                            <a href="images/space-taft-commercial-lobbySALE.jpg" class="retail-board-btn" data-lightbox-src="images/space-taft-commercial-lobbySALE.jpg" data-lightbox-title="Commercial Lobby — Commercial Spaces For Sale">
+                                <img src="images/space-taft-commercial-lobbySALE.jpg" width="818" height="470" alt="Commercial Lobby - For Sale" />
+                                <span class="blueprint-zoom-Chip">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path stroke-linecap="round" d="M21 21l-4.35-4.35M11 8v6M8 11h6" /></svg>
+                                    <span>Zoom Schedule</span>
+                                </span>
+                            </a>
+                            <div class="retail-schedule-mini" style="margin-top: 1rem; grid-template-columns: 1fr;">
+                                <div><strong>Mezzanine (224 sqm)</strong><span>Php 35M</span></div>
+                                <div><strong>Ground Floor (160 sqm)</strong><span>Php 24M</span></div>
+                            </div>
+                        </div>
+                        <a href="contact.html?unit=retail-sale" class="btn btn-sage btn-sm">Inquire Commercial Purchase</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Interactive Zoom & Pan Blueprint Lightbox Modal -->
+    <div id="blueprint-lightbox" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-title">
+        <div class="modal-dialog">
+            <div class="modal-toolbar">
+                <h3 id="lightbox-title" class="modal-title">Architectural Plan</h3>
+                <div class="modal-controls">
+                    <button type="button" id="zoom-out-btn" class="modal-ctrl-btn" aria-label="Zoom out">&minus;</button>
+                    <span id="zoom-readout" class="zoom-readout">100%</span>
+                    <button type="button" id="zoom-in-btn" class="modal-ctrl-btn" aria-label="Zoom in">&plus;</button>
+                    <button type="button" id="zoom-reset-btn" class="modal-ctrl-btn">Reset</button>
+                    <a id="lightbox-open-raw" href="images/space-taft-tower-plan.jpg" target="_blank" rel="noopener" class="modal-ctrl-btn">Full File</a>
+                    <button type="button" id="lightbox-close-btn" class="modal-ctrl-btn" aria-label="Close lightbox">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" /></svg>
+                    </button>
+                </div>
+            </div>
+            <div id="lightbox-canvas" class="lightbox-canvas">
+                <img id="lightbox-img" src="images/space-taft-tower-plan.jpg" alt="Architectural Plan" />
+            </div>
+            <div class="modal-hint-bar">
+                <span>Scroll or click +/- to zoom · Drag to pan architectural details</span>
+                <span>Press ESC to close</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Collapsible Speculative Redesign Portfolio Pill -->
+    <aside id="portfolio-pill" class="portfolio-pill" aria-label="Portfolio Redesign Notice">
+        <div class="portfolio-pill-panel">
+            <strong>Speculative Portfolio Redesign</strong>
+            <p>Developed by Antonio III Buenafe. Created strictly for educational and UI/UX portfolio purposes—not affiliated with or endorsed by Pacific Avelex.</p>
+        </div>
+        <button type="button" id="portfolio-pill-trigger" class="portfolio-pill-trigger" aria-expanded="false">
+            <span class="portfolio-pill-dot" aria-hidden="true"></span>
+            <span>Speculative Redesign</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 15l-6-6-6 6" />
+            </svg>
+        </button>
+    </aside>
+
+    <!-- Global Architectural Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand-plaque">
+                        <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" />
+                    </div>
+                    <p class="footer-tagline">
+                        Space Taft is a 28-storey condormitel along Taft Avenue upgrading urban living for students, health workers, and young professionals.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="space-taft.html">Space Taft Details</a></li>
+                        <li><a href="updates.html">Construction Updates</a></li>
+                        <li><a href="downloads.html">Document Vault</a></li>
+                        <li><a href="contact.html">Contact &amp; Leasing</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Contact Details</h3>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-5.2-7-11a7 7 0 1114 0c0 5.8-7 11-7 11z" /><circle cx="12" cy="10" r="2.5" /></svg>
+                            <span>1952 Taft Avenue, Malate, Manila, Philippines</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 16.92z" /></svg>
+                            <a href="tel:+6325215717">+63 2 521 5717</a>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path stroke-linecap="round" stroke-linejoin="round" d="M3 7l9 6 9-6" /></svg>
+                            <a href="mailto:info@spacetaft.com">info@spacetaft.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy;2026 Pacific Avelex. All rights reserved.</p>
+                <p class="footer-advisory">
+                    Developed by Antonio III Buenafe &mdash; ADVISORY: This is only a speculative redesign created for educational and portfolio purposes. It is not affiliated with or endorsed by Pacific Avelex.
+                </p>
+            </div>
         </div>
     </footer>
 

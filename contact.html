@@ -3,88 +3,309 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CONTACT - Space Taft</title>
+    <meta name="description" content="Contact Space Taft by Pacific Avelex at 1952 Taft Avenue, Malate, Manila to schedule a visit or inquire about units." />
+    <title>Contact &amp; Leasing — Space Taft | Pacific Avelex</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231A246B'/%3E%3Crect x='7' y='7' width='13' height='13' fill='none' stroke='%23C0A585' stroke-width='2.5'/%3E%3Crect x='13' y='13' width='12' height='12' fill='none' stroke='%23EFE6BD' stroke-width='2'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-        <header class="main-header">
-            <nav class="main-nav">
-                <a href="index.html" class="logo">
-                     <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" class="logo-img"/>
-                </a>
-                <ul class="nav-links">
-                    <li><a href="index.html" class="{% if page.url == '/' %}active{% endif %}">HOME</a></li>
-                    <li><a href="space-taft.html" class="logo-text {% if page.url contains 'space-taft' %}active{% endif %}">SPACE TAFT</a></li>
-                    <li><a href="updates.html" class="{% if page.url contains 'updates' %}active{% endif %}">UPDATES</a></li>
-                    <li><a href="downloads.html" class="{% if page.url contains 'downloads' %}active{% endif %}">DOWNLOADS</a></li>
-                    <li><a href="contact.html" class="active">CONTACT</a></li>
+    <!-- Global Sticky Glassmorphic Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand-link" aria-label="Pacific Avelex — Space Taft Home">
+                <span class="brand-logo-wrap">
+                    <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" class="brand-logo-img" />
+                </span>
+                <span class="brand-wordmark">
+                    <span class="brand-wordmark-title">Space Taft</span>
+                    <span class="brand-wordmark-sub">1952 Taft Ave · Manila</span>
+                </span>
+            </a>
+
+            <nav class="primary-nav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="space-taft.html" class="nav-link">Space Taft</a></li>
+                    <li><a href="updates.html" class="nav-link">Updates</a></li>
+                    <li><a href="downloads.html" class="nav-link">Downloads</a></li>
+                    <li><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
                 </ul>
             </nav>
-            <div class="header-blue-line"></div>
-        </header>
 
-    <main>
-        <section class="page-header themed-section">
-            <div class="section-container">
-                <h1 class="gradient-text">Contact Us</h1>
-                <p class="section-intro">We'd love to hear from you. Get in touch to schedule a visit or learn more about our units.</p>
-            </div>
-        </section>
-
-        <section class="contact-section">
-            <div class="section-container contact-layout">
-                <div class="contact-info-card">
-                    <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" class="contact-logo" class="logo-img" />
-                    <h3>Contact Details</h3>
-                    <p><strong>Address:</strong><br>1952 Taft Avenue, Malate, Manila, Philippines</p>
-                    <p><strong>Phone:</strong><br>+63 2 521 5717</p>
-                    <p><strong>Email:</strong><br><a href="mailto:info@spacetatf.com" class="link-styled">info@spacetatf.com</a></p>
-                </div>
-                
-                <div class="contact-form-card">
-                    <h3>Send a Message</h3>
-                    <form id="contact-form" action="#" method="POST">
-                        <div class="form-group">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" name="name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="phone">Phone</label>
-                            <input type="tel" id="phone" name="phone">
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="cta-button">Submit Message</button>
-                    </form>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer class="main-footer">
-        <div class="footer-content">
-            <div class="footer-contact">
-                <h4>Contact Details</h4>
-                <p><strong>Phone:</strong> +63 2 521 5717</p>
-                <p><strong>Address:</strong> 1952 Taft Avenue, Malate, Manila, Philippines</p>
+            <div class="header-actions">
+                <a href="space-taft.html#units" class="btn btn-outline header-cta">View Units</a>
+                <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h11" />
+                    </svg>
+                </button>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p class="footer-copyright">©2025 Pacific Avelex. All rights reserved.</p>
-            <p class="footer-credit">Developed by Antonio III Buenafe
-                                <br><br> ADVISORY: This is only a speculative redesign created for educational and portfolio purposes. It is not affiliated with or endorsed by Pacific Avelex.
-            </p>
+        <div class="scroll-progress" aria-hidden="true"></div>
+    </header>
+
+    <!-- Full-Screen Animated Mobile Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site Navigation">
+        <div class="mobile-drawer-top">
+            <a href="index.html" class="brand-link">
+                <span class="brand-logo-wrap">
+                    <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" class="brand-logo-img" />
+                </span>
+                <span class="brand-wordmark" style="display:flex;">
+                    <span class="brand-wordmark-title">Space Taft</span>
+                    <span class="brand-wordmark-sub">Pacific Avelex</span>
+                </span>
+            </a>
+            <button type="button" id="mobile-drawer-close" class="mobile-drawer-close" aria-label="Close navigation menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" />
+                </svg>
+            </button>
+        </div>
+
+        <ul class="mobile-drawer-nav">
+            <li><a href="index.html" class="mobile-drawer-link"><span>Home</span><span class="mono-label">01</span></a></li>
+            <li><a href="space-taft.html" class="mobile-drawer-link"><span>Space Taft</span><span class="mono-label">02</span></a></li>
+            <li><a href="updates.html" class="mobile-drawer-link"><span>Updates</span><span class="mono-label">03</span></a></li>
+            <li><a href="downloads.html" class="mobile-drawer-link"><span>Downloads</span><span class="mono-label">04</span></a></li>
+            <li><a href="contact.html" class="mobile-drawer-link active"><span>Contact</span><span class="mono-label">05</span></a></li>
+        </ul>
+
+        <div class="mobile-drawer-footer">
+            <div class="mobile-drawer-meta">
+                <strong>1952 Taft Avenue, Malate, Manila</strong>
+                <span>+63 2 521 5717 · info@spacetaft.com</span>
+            </div>
+            <a href="space-taft.html#units" class="btn btn-primary">Explore Units</a>
+        </div>
+    </div>
+
+    <main id="main-content">
+        <!-- Editorial Page Hero -->
+        <section class="page-hero">
+            <div class="container page-hero-inner">
+                <div class="page-hero-copy">
+                    <span class="eyebrow">Leasing &amp; Property Concierge</span>
+                    <h1>Contact <span class="serif-accent">Us</span></h1>
+                    <p>We'd love to hear from you. Get in touch to schedule a visit or learn more about our units.</p>
+                </div>
+                <div class="page-hero-meta">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 16.92z" />
+                    </svg>
+                    <div>
+                        <span class="mono-label" style="display:block; color: var(--navy-deep);">Direct Desk</span>
+                        <span style="font-size: 0.82rem; color: var(--ink-muted);">+63 2 521 5717</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Split Architectural Contact Card + Interactive Form -->
+        <section class="section-pad" aria-label="Contact Details and Inquiry Form">
+            <div class="container contact-split-grid">
+                <!-- Left: Architectural Concierge Card -->
+                <aside class="concierge-card">
+                    <div>
+                        <div class="footer-brand-plaque">
+                            <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" class="logo-img" />
+                        </div>
+                        <h2>Contact Details</h2>
+                        <p class="concierge-lead">Reach our Taft Avenue leasing office directly or copy any detail with one click.</p>
+                    </div>
+
+                    <div class="concierge-items">
+                        <!-- Address -->
+                        <div class="concierge-item">
+                            <div>
+                                <span class="concierge-item-label">Address</span>
+                                <p class="concierge-item-value">1952 Taft Avenue, Malate, Manila, Philippines</p>
+                            </div>
+                            <button type="button" class="copy-btn" data-copy="1952 Taft Avenue, Malate, Manila, Philippines" aria-label="Copy address">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" /><path stroke-linecap="round" stroke-linejoin="round" d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" /></svg>
+                                <span class="copy-btn-label">Copy</span>
+                            </button>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="concierge-item">
+                            <div>
+                                <span class="concierge-item-label">Phone</span>
+                                <p class="concierge-item-value"><a href="tel:+6325215717">+63 2 521 5717</a></p>
+                            </div>
+                            <button type="button" class="copy-btn" data-copy="+63 2 521 5717" aria-label="Copy phone number">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" /><path stroke-linecap="round" stroke-linejoin="round" d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" /></svg>
+                                <span class="copy-btn-label">Copy</span>
+                            </button>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="concierge-item">
+                            <div>
+                                <span class="concierge-item-label">Email</span>
+                                <p class="concierge-item-value"><a href="mailto:info@spacetaft.com">info@spacetaft.com</a></p>
+                            </div>
+                            <button type="button" class="copy-btn" data-copy="info@spacetaft.com" aria-label="Copy email address">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" /><path stroke-linecap="round" stroke-linejoin="round" d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" /></svg>
+                                <span class="copy-btn-label">Copy</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="concierge-mini-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.3276662703816!2d120.99343947476839!3d14.577549776999251!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c99e909565f1%3A0xc3f17387a6df1f52!2s1952%20Taft%20Ave%2C%20Malate%2C%20Manila%2C%201004%20Metro%20Manila%2C%20Philippines!5e0!3m2!1sen!2sus!4v1726857185012!5m2!1sen!2sus" width="400" height="200" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of 1952 Taft Avenue, Malate, Manila"></iframe>
+                    </div>
+                </aside>
+
+                <!-- Right: Interactive Inquiry Form -->
+                <div class="inquiry-form-card">
+                    <h2>Send a Message</h2>
+                    <p class="inquiry-form-sub">Select a unit layout or document request and our leasing desk will respond with availability.</p>
+
+                    <div id="prefill-banner" class="prefill-banner" hidden role="status">
+                        <span id="prefill-banner-text">Pre-filled from your selection</span>
+                        <button type="button" id="prefill-clear-btn" class="prefill-clear-btn">Clear selection</button>
+                    </div>
+
+                    <form id="contact-form" action="#" method="POST" novalidate>
+                        <div class="form-field">
+                            <label for="unit-select">
+                                <span>Inquiry Topic / Unit Preference</span>
+                            </label>
+                            <select id="unit-select" name="unit" class="form-control">
+                                <option value="general">General Inquiry / Site Viewing</option>
+                                <option value="17sqm">17sqm Condormitel Unit (3 Beds)</option>
+                                <option value="19sqm">19sqm Condormitel Unit (4 Beds)</option>
+                                <option value="20sqm">20sqm Condormitel Unit (4 Beds)</option>
+                                <option value="retail-rent">Commercial Retail Space — For Rent</option>
+                                <option value="retail-sale">Commercial Retail Space — For Sale</option>
+                                <option value="application-form">Document Request — Application Form</option>
+                                <option value="lease-agreement">Document Request — Sample Lease Agreement</option>
+                            </select>
+                        </div>
+
+                        <div class="form-grid-2">
+                            <div class="form-field">
+                                <label for="name"><span>Name *</span></label>
+                                <input type="text" id="name" name="name" class="form-control" placeholder="Juan Dela Cruz" autocomplete="name" required />
+                                <span id="name-error" class="field-error" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="email"><span>Email *</span></label>
+                                <input type="email" id="email" name="email" class="form-control" placeholder="juan@example.com" autocomplete="email" required />
+                                <span id="email-error" class="field-error" aria-live="polite"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="phone">
+                                <span>Phone</span>
+                                <span class="field-optional">Optional</span>
+                            </label>
+                            <input type="tel" id="phone" name="phone" class="form-control" placeholder="+63 917 000 0000" autocomplete="tel" />
+                            <span id="phone-error" class="field-error" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="message"><span>Message *</span></label>
+                            <textarea id="message" name="message" rows="5" class="form-control" placeholder="Tell us your preferred unit size, move-in timeline, or preferred viewing schedule..." required></textarea>
+                            <span id="message-error" class="field-error" aria-live="polite"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary form-submit-btn">
+                            <span>Submit Message</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                            </svg>
+                        </button>
+                    </form>
+
+                    <!-- Animated Confirmation State -->
+                    <div id="form-success-state" class="form-success-state" hidden aria-live="polite">
+                        <div class="form-success-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M20 6L9 17l-5-5" />
+                            </svg>
+                        </div>
+                        <h3>Inquiry Received</h3>
+                        <p id="form-success-summary">Thank you for contacting Space Taft. Our leasing desk will respond shortly.</p>
+                        <button type="button" id="form-reset-btn" class="btn btn-outline">Send Another Message</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Collapsible Speculative Redesign Portfolio Pill -->
+    <aside id="portfolio-pill" class="portfolio-pill" aria-label="Portfolio Redesign Notice">
+        <div class="portfolio-pill-panel">
+            <strong>Speculative Portfolio Redesign</strong>
+            <p>Developed by Antonio III Buenafe. Created strictly for educational and UI/UX portfolio purposes—not affiliated with or endorsed by Pacific Avelex.</p>
+        </div>
+        <button type="button" id="portfolio-pill-trigger" class="portfolio-pill-trigger" aria-expanded="false">
+            <span class="portfolio-pill-dot" aria-hidden="true"></span>
+            <span>Speculative Redesign</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 15l-6-6-6 6" />
+            </svg>
+        </button>
+    </aside>
+
+    <!-- Global Architectural Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand-plaque">
+                        <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" />
+                    </div>
+                    <p class="footer-tagline">
+                        Space Taft is a 28-storey condormitel along Taft Avenue upgrading urban living for students, health workers, and young professionals.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="space-taft.html">Space Taft Details</a></li>
+                        <li><a href="updates.html">Construction Updates</a></li>
+                        <li><a href="downloads.html">Document Vault</a></li>
+                        <li><a href="contact.html">Contact &amp; Leasing</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Contact Details</h3>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-5.2-7-11a7 7 0 1114 0c0 5.8-7 11-7 11z" /><circle cx="12" cy="10" r="2.5" /></svg>
+                            <span>1952 Taft Avenue, Malate, Manila, Philippines</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 16.92z" /></svg>
+                            <a href="tel:+6325215717">+63 2 521 5717</a>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path stroke-linecap="round" stroke-linejoin="round" d="M3 7l9 6 9-6" /></svg>
+                            <a href="mailto:info@spacetaft.com">info@spacetaft.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy;2026 Pacific Avelex. All rights reserved.</p>
+                <p class="footer-advisory">
+                    Developed by Antonio III Buenafe &mdash; ADVISORY: This is only a speculative redesign created for educational and portfolio purposes. It is not affiliated with or endorsed by Pacific Avelex.
+                </p>
+            </div>
         </div>
     </footer>
 

@@ -3,134 +3,565 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>HOME - Space Taft</title>
+    <meta name="description" content="Space Taft by Pacific Avelex — a 28-storey residential condormitel along Taft Avenue, Malate, Manila." />
+    <title>Space Taft by Pacific Avelex — Architectural Condormitel Living</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231A246B'/%3E%3Crect x='7' y='7' width='13' height='13' fill='none' stroke='%23C0A585' stroke-width='2.5'/%3E%3Crect x='13' y='13' width='12' height='12' fill='none' stroke='%23EFE6BD' stroke-width='2'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <header class="main-header">
-        <nav class="main-nav">
-            <a href="index.html" class="logo">
-                <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" class="logo-img"/>
+    <!-- Global Sticky Glassmorphic Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand-link" aria-label="Pacific Avelex — Space Taft Home">
+                <span class="brand-logo-wrap">
+                    <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" class="brand-logo-img" />
+                </span>
+                <span class="brand-wordmark">
+                    <span class="brand-wordmark-title">Space Taft</span>
+                    <span class="brand-wordmark-sub">1952 Taft Ave · Manila</span>
+                </span>
             </a>
-            <ul class="nav-links">
-                <li><a href="index.html" class="active">HOME</a></li>
-                <li><a href="space-taft.html" class="logo-text {% if page.url contains 'space-taft' %}active{% endif %}">SPACE TAFT</a></li>
-                <li><a href="updates.html" class="{% if page.url contains 'updates' %}active{% endif %}">UPDATES</a></li>
-                <li><a href="downloads.html" class="{% if page.url contains 'downloads' %}active{% endif %}">DOWNLOADS</a></li>
-                <li><a href="contact.html" class="{% if page.url contains 'contact' %}active{% endif %}">CONTACT</a></li>
-            </ul>
-        </nav>
-        <div class="header-blue-line"></div>
-    </header>
 
-    <main>
-        <section class="hero-slideshow">
-            <div class="slideshow-overlay"></div>
-            <div class="slideshow-container">
-                <img class="slide" src="images/01.jpg" alt="Dormitory slide 1" />
-                <img class="slide" src="images/02.jpg" alt="Dormitory slide 2" />
-                <img class="slide" src="images/03.jpg" alt="Dormitory slide 3" />
-                <img class="slide" src="images/04.jpg" alt="Dormitory slide 4" />
-            </div>
-        </section>
+            <nav class="primary-nav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+                    <li><a href="space-taft.html" class="nav-link">Space Taft</a></li>
+                    <li><a href="updates.html" class="nav-link">Updates</a></li>
+                    <li><a href="downloads.html" class="nav-link">Downloads</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
 
-        <section class="dorm-identity">
-            <h1 class="gradient-text">Redefining Dormitory Living</h1>
-        </section>
-
-        <section class="property-info">
-            <div class="property-content">
-                <div class="property-image">
-                    <img src="images/space-taft.jpg" alt="Image of Space Taft building" />
-                </div>
-                <div class="property-description">
-                    <p>Space Taft is a 28-storey condormitel (combination of condominium & dormitory units that will be operated as hotel) strategically located along Taft Avenue.</p>
-                </div>
-            </div>
-            <div class="additional-info">
-                <p>Space Taft offers an upgrade to the typical bedspace experience of students, health workers and young urban professionals.</p>
-                <a href="space-taft.html" class="cta-button">Read more</a>
-            </div>
-        </section>
-
-        <section id="amenities" class="themed-section">
-            <div class="section-container">
-                <h2 class="section-title">Amenities</h2>
-                <p class="section-intro">Explore the modern facilities and shared spaces that support your lifestyle.</p>
-                <div class="amenities-grid">
-                    <div class="amenity-item"><span>📚</span><h3>Study Lounge</h3></div>
-                    <div class="amenity-item"><span>🏋️</span><h3>Active Gym</h3></div>
-                    <div class="amenity-item"><span>🏊</span><h3>Swimming Pool</h3></div>
-                    <div class="amenity-item"><span>🔒</span><h3>24/7 Security</h3></div>
-                </div>
-            </div>
-        </section>
-
-        <section id="location" class="location-section">
-            <div class="section-container">
-                <div class="location-text">
-                    <h2 class="section-title">Our Location</h2>
-                    <p class="section-intro">Conveniently located in Manila's University Belt, close to major establishments.</p>
-                    <ul class="location-list">
-                        <li><strong>Universities:</strong> De La Salle University, UP Manila, University of Santo Tomas, Adamson University</li>
-                        <li><strong>Transport:</strong> LRT-1 (Vito Cruz Station)</li>
-                        <li><strong>Hospitals:</strong> Philippine General Hospital, Manila Doctors Hospital</li>
-                    </ul>
-                </div>
-                <div class="location-map">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.3276662703816!2d120.99343947476839!3d14.577549776999251!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c99e909565f1%3A0xc3f17387a6df1f52!2s1952%20Taft%20Ave%2C%20Malate%2C%20Manila%2C%201004%20Metro%20Manila%2C%20Philippines!5e0!3m2!1sen!2sus!4v1726857185012!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                </div>
-            </div>
-        </section>
-
-        <section class="testimonials-section">
-            <div class="section-container">
-                <h2 class="section-title">Testimonials</h2>
-                <div class="testimonials-grid">
-                    <div class="testimonial-card">
-                        <p>"Living at Space Taft has been a game-changer. The amenities are top-notch and the location is incredibly convenient for my studies."</p>
-                        <h4>- Maria L., Student</h4>
-                    </div>
-                    <div class="testimonial-card">
-                        <p>"The security and management are excellent. It gives me peace of mind knowing my daughter is in a safe and supportive environment."</p>
-                        <h4>- Mr. Reyes, Parent</h4>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <section class="blue-cta-section">
-            <div class="section-container">
-                <h2 class="section-title">Ready to Redefine Your Living Experience?</h2>
-                <p class="section-intro">Inquire about our rates and availability today.</p>
-                <a href="contact.html" class="cta-button">Contact Us</a>
-            </div>
-        </section>
-
-    </main>
-
-    <footer class="main-footer">
-        <div class="footer-content">
-            <div class="footer-contact">
-                <h4>Contact Details</h4>
-                <p><strong>Phone:</strong> +63 2 521 5717</p>
-                <p><strong>Address:</strong> 1952 Taft Avenue, Malate, Manila, Philippines</p>
+            <div class="header-actions">
+                <a href="contact.html" class="btn btn-primary header-cta">
+                    <span>Inquire Now</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h11" />
+                    </svg>
+                </button>
             </div>
         </div>
-        <div class="footer-bottom">
-            <p class="footer-copyright">©2025 Pacific Avelex. All rights reserved.</p>
-            <p class="footer-credit">Developed by Antonio III Buenafe
-                <br><br> ADVISORY: This is only a speculative redesign created for educational and portfolio purposes. It is not affiliated with or endorsed by Pacific Avelex.
-            </p>
+        <div class="scroll-progress" aria-hidden="true"></div>
+    </header>
+
+    <!-- Full-Screen Animated Mobile Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site Navigation">
+        <div class="mobile-drawer-top">
+            <a href="index.html" class="brand-link">
+                <span class="brand-logo-wrap">
+                    <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" class="brand-logo-img" />
+                </span>
+                <span class="brand-wordmark" style="display:flex;">
+                    <span class="brand-wordmark-title">Space Taft</span>
+                    <span class="brand-wordmark-sub">Pacific Avelex</span>
+                </span>
+            </a>
+            <button type="button" id="mobile-drawer-close" class="mobile-drawer-close" aria-label="Close navigation menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" />
+                </svg>
+            </button>
+        </div>
+
+        <ul class="mobile-drawer-nav">
+            <li><a href="index.html" class="mobile-drawer-link active"><span>Home</span><span class="mono-label">01</span></a></li>
+            <li><a href="space-taft.html" class="mobile-drawer-link"><span>Space Taft</span><span class="mono-label">02</span></a></li>
+            <li><a href="updates.html" class="mobile-drawer-link"><span>Updates</span><span class="mono-label">03</span></a></li>
+            <li><a href="downloads.html" class="mobile-drawer-link"><span>Downloads</span><span class="mono-label">04</span></a></li>
+            <li><a href="contact.html" class="mobile-drawer-link"><span>Contact</span><span class="mono-label">05</span></a></li>
+        </ul>
+
+        <div class="mobile-drawer-footer">
+            <div class="mobile-drawer-meta">
+                <strong>1952 Taft Avenue, Malate, Manila</strong>
+                <span>+63 2 521 5717 · info@spacetaft.com</span>
+            </div>
+            <a href="contact.html" class="btn btn-primary">Schedule a Viewing</a>
+        </div>
+    </div>
+
+    <main id="main-content">
+        <!-- Editorial Asymmetric Split Hero -->
+        <section class="hero-split-section" aria-label="Space Taft Introduction">
+            <div class="container hero-split-grid">
+                <div class="hero-copy-col">
+                    <span class="eyebrow">1952 Taft Avenue · Malate, Manila</span>
+                    <h1 class="hero-display-title">
+                        Redefining
+                        <span class="serif-accent">Dormitory Living</span>
+                    </h1>
+                    <p class="hero-lead">
+                        A 28-storey residential condormitel along Manila's University Belt—combining condominium ownership, modern dormitory community, and hotel-operated hospitality.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="space-taft.html" class="btn btn-primary">
+                            <span>Explore Space Taft</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                        <a href="contact.html" class="btn btn-outline">Inquire Availability</a>
+                    </div>
+
+                    <div class="hero-specs-strip" aria-label="Key Architectural Specifications">
+                        <div class="hero-spec-item">
+                            <span class="hero-spec-val">28-Storey</span>
+                            <span class="hero-spec-lbl">Condormitel Tower</span>
+                        </div>
+                        <div class="hero-spec-item">
+                            <span class="hero-spec-val">5th Floor</span>
+                            <span class="hero-spec-lbl">Amenity Deck</span>
+                        </div>
+                        <div class="hero-spec-item">
+                            <span class="hero-spec-val">17 · 19 · 20 sqm</span>
+                            <span class="hero-spec-lbl">Unit Layouts</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Framed Ken Burns Showcase Stage (Preserves 390x297 Sharpness) -->
+                <div id="hero-stage" class="hero-stage-card">
+                    <div class="hero-stage-header">
+                        <span class="hero-stage-badge">Space Taft Showcase</span>
+                        <span>Pacific Avelex</span>
+                    </div>
+
+                    <div class="hero-viewport">
+                        <img class="hero-slide is-active" src="images/01.jpg" width="390" height="297" alt="Commercial Lobby and Retail Atrium" data-caption="Commercial Lobby & Retail Atrium" />
+                        <img class="hero-slide" src="images/02.jpg" width="390" height="297" alt="Furnished Condormitel Residence" data-caption="Furnished Condormitel Residence" />
+                        <img class="hero-slide" src="images/03.jpg" width="390" height="297" alt="Amenity Deck Swimming Pool and Lounge" data-caption="Amenity Deck Swimming Pool & Lounge" />
+                        <img class="hero-slide" src="images/04.jpg" width="390" height="297" alt="Glass-Enclosed Active Gym" data-caption="Glass-Enclosed Active Gym" />
+
+                        <div class="hero-caption-overlay">
+                            <span id="hero-caption-text" class="hero-caption-text">Commercial Lobby &amp; Retail Atrium</span>
+                            <span id="hero-caption-index" class="hero-caption-index">01 / 04</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-progress-track" aria-hidden="true">
+                        <div id="hero-progress-fill" class="hero-progress-fill"></div>
+                    </div>
+
+                    <div class="hero-controls">
+                        <div class="hero-slide-tabs" role="tablist" aria-label="Hero Slides">
+                            <button type="button" class="hero-slide-tab is-active" role="tab" aria-selected="true" aria-label="Slide 1: Commercial Lobby">01</button>
+                            <button type="button" class="hero-slide-tab" role="tab" aria-selected="false" aria-label="Slide 2: Residence">02</button>
+                            <button type="button" class="hero-slide-tab" role="tab" aria-selected="false" aria-label="Slide 3: Pool Deck">03</button>
+                            <button type="button" class="hero-slide-tab" role="tab" aria-selected="false" aria-label="Slide 4: Active Gym">04</button>
+                        </div>
+                        <div class="hero-arrow-group">
+                            <button type="button" id="hero-prev" class="hero-arrow-btn" aria-label="Previous slide">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6" />
+                                </svg>
+                            </button>
+                            <button type="button" id="hero-next" class="hero-arrow-btn" aria-label="Next slide">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 6l6 6-6 6" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Asymmetric Editorial Property Showcase -->
+        <section class="section-pad" aria-labelledby="property-heading">
+            <div class="container property-showcase-grid">
+                <div class="property-visual-frame">
+                    <img src="images/space-taft.jpg" width="573" height="565" alt="Exterior architectural perspective of Space Taft tower" />
+                    <div class="property-visual-caption">
+                        <span>Space Taft Architectural Facade</span>
+                        <span>Taft Avenue, Manila</span>
+                    </div>
+                </div>
+
+                <div class="property-editorial-body">
+                    <div>
+                        <span class="eyebrow">Architectural Concept</span>
+                        <h2 id="property-heading" class="section-title">
+                            Urban Hospitality Meets <span class="serif-accent">Academic Focus</span>
+                        </h2>
+                    </div>
+
+                    <p class="property-lead-text">
+                        Space Taft is a 28-storey condormitel (combination of condominium &amp; dormitory units that will be operated as hotel) strategically located along Taft Avenue.
+                    </p>
+
+                    <div class="property-callout-card">
+                        <p>
+                            Space Taft offers an upgrade to the typical bedspace experience of students, health workers and young urban professionals.
+                        </p>
+                    </div>
+
+                    <div class="property-pillars">
+                        <div class="property-pillar">
+                            <strong>Ground &amp; Mezzanine</strong>
+                            <span>Commercial Retail Atrium</span>
+                        </div>
+                        <div class="property-pillar">
+                            <strong>3 Elevators</strong>
+                            <span>High-Rise Vertical Access</span>
+                        </div>
+                        <div class="property-pillar">
+                            <strong>Digital Locks</strong>
+                            <span>24-Hour Secured Premises</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <a href="space-taft.html" class="btn btn-primary">
+                            <span>Read More &amp; View Floor Plans</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Bento-Grid Amenities -->
+        <section id="amenities" class="section-pad surface-warm" aria-labelledby="amenities-heading">
+            <div class="container">
+                <div class="section-header centered">
+                    <span class="eyebrow">5th Floor Amenity Deck &amp; Facilities</span>
+                    <h2 id="amenities-heading" class="section-title">
+                        Curated Spaces for <span class="serif-accent">Balanced Living</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        Explore the modern facilities and shared spaces that support your lifestyle.
+                    </p>
+                </div>
+
+                <div class="bento-grid">
+                    <!-- Swimming Pool -->
+                    <article class="bento-card bento-span-7 bento-card-featured">
+                        <div>
+                            <div class="bento-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M2 16c1.5 0 2.2-1 3.5-1s2 1 3.5 1 2.2-1 3.5-1 2 1 3.5 1 2.2-1 3.5-1 2 .8 2.5 1M2 20c1.5 0 2.2-1 3.5-1s2 1 3.5 1 2.2-1 3.5-1 2 1 3.5 1 2.2-1 3.5-1 2 .8 2.5 1M8 12V6a2 2 0 014 0v6M8 9h4" />
+                                </svg>
+                            </div>
+                            <span class="mono-label" style="color: var(--sage-accent);">Amenity Deck</span>
+                            <h3>Swimming Pool</h3>
+                            <p>Unwind between classes or hospital shifts beside the open-air lap and lounge pool deck on the 5th floor.</p>
+                        </div>
+                        <div class="bento-media">
+                            <img src="images/space-taft-pool.jpg" width="748" height="307" alt="Space Taft Swimming Pool and Lounge Deck" />
+                        </div>
+                    </article>
+
+                    <!-- Study Lounge -->
+                    <article class="bento-card bento-span-5">
+                        <div>
+                            <div class="bento-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 19.5A2.5 2.5 0 016.5 17H20M4 19.5A2.5 2.5 0 006.5 22H20V2H6.5A2.5 2.5 0 004 4.5v15z" />
+                                </svg>
+                            </div>
+                            <span class="mono-label" style="color: var(--ink-muted);">Academic Sanctuary</span>
+                            <h3>Study Lounge</h3>
+                            <p>Dedicated Function Hall and Study Hall with Wi-Fi provision across all floors, engineered for quiet concentration and group review.</p>
+                        </div>
+                        <span class="mono-label" style="color: var(--navy-deep);">Wi-Fi Provision · All Floors</span>
+                    </article>
+
+                    <!-- 24/7 Security -->
+                    <article class="bento-card bento-span-5 bento-card-dark">
+                        <div>
+                            <div class="bento-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
+                                </svg>
+                            </div>
+                            <span class="mono-label" style="color: var(--travertine);">Peace of Mind</span>
+                            <h3>24/7 Security</h3>
+                            <p>Round-the-clock security personnel, common-area CCTV monitoring, automated fire detection, and digital lock unit access.</p>
+                        </div>
+                        <span class="mono-label" style="color: var(--travertine);">CCTV · Digital Lock System</span>
+                    </article>
+
+                    <!-- Active Gym -->
+                    <article class="bento-card bento-span-7 bento-card-featured">
+                        <div>
+                            <div class="bento-icon-box" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11" />
+                                </svg>
+                            </div>
+                            <span class="mono-label" style="color: var(--sage-accent);">Wellness Facility</span>
+                            <h3>Active Gym</h3>
+                            <p>Glass-enclosed cardio and fitness center overlooking the 5th-floor terrace so daily wellness stays steps from your door.</p>
+                        </div>
+                        <div class="bento-media">
+                            <img src="images/space-taft-gym.jpg" width="605" height="360" alt="Space Taft Glass-Enclosed Active Gym" />
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- University Belt Proximity + Filterable Landmark Tabs -->
+        <section id="location" class="section-pad" aria-labelledby="location-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Strategic Connectivity</span>
+                    <h2 id="location-heading" class="section-title">
+                        Our Location in Manila's <span class="serif-accent">University Belt</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        Conveniently located in Manila's University Belt, close to major establishments.
+                    </p>
+                </div>
+
+                <div class="location-explorer-grid">
+                    <div>
+                        <div class="filter-pills" data-filter-group="landmarks" role="group" aria-label="Filter Nearby Landmarks">
+                            <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">
+                                <span>All</span>
+                                <span class="filter-pill-count">7</span>
+                            </button>
+                            <button type="button" class="filter-pill" data-filter="universities" aria-pressed="false">
+                                <span>Universities</span>
+                                <span class="filter-pill-count">4</span>
+                            </button>
+                            <button type="button" class="filter-pill" data-filter="transit" aria-pressed="false">
+                                <span>Transit</span>
+                                <span class="filter-pill-count">1</span>
+                            </button>
+                            <button type="button" class="filter-pill" data-filter="hospitals" aria-pressed="false">
+                                <span>Hospitals</span>
+                                <span class="filter-pill-count">2</span>
+                            </button>
+                        </div>
+
+                        <div class="landmark-cards">
+                            <div class="landmark-item" data-filter-target="landmarks" data-category="universities">
+                                <div class="landmark-item-left">
+                                    <span class="landmark-icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3L2 8l10 5 10-5-10-5zM6 10.5v5.5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5" /></svg>
+                                    </span>
+                                    <span class="landmark-name">De La Salle University</span>
+                                </div>
+                                <span class="landmark-tag">University</span>
+                            </div>
+
+                            <div class="landmark-item" data-filter-target="landmarks" data-category="universities">
+                                <div class="landmark-item-left">
+                                    <span class="landmark-icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3L2 8l10 5 10-5-10-5zM6 10.5v5.5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5" /></svg>
+                                    </span>
+                                    <span class="landmark-name">UP Manila</span>
+                                </div>
+                                <span class="landmark-tag">University</span>
+                            </div>
+
+                            <div class="landmark-item" data-filter-target="landmarks" data-category="universities">
+                                <div class="landmark-item-left">
+                                    <span class="landmark-icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3L2 8l10 5 10-5-10-5zM6 10.5v5.5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5" /></svg>
+                                    </span>
+                                    <span class="landmark-name">University of Santo Tomas</span>
+                                </div>
+                                <span class="landmark-tag">University</span>
+                            </div>
+
+                            <div class="landmark-item" data-filter-target="landmarks" data-category="universities">
+                                <div class="landmark-item-left">
+                                    <span class="landmark-icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3L2 8l10 5 10-5-10-5zM6 10.5v5.5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5" /></svg>
+                                    </span>
+                                    <span class="landmark-name">Adamson University</span>
+                                </div>
+                                <span class="landmark-tag">University</span>
+                            </div>
+
+                            <div class="landmark-item" data-filter-target="landmarks" data-category="transit">
+                                <div class="landmark-item-left">
+                                    <span class="landmark-icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="3" width="14" height="15" rx="3" /><path stroke-linecap="round" d="M5 11h14M8.5 15h.01M15.5 15h.01M8 18l-2 3M16 18l2 3" /></svg>
+                                    </span>
+                                    <span class="landmark-name">LRT-1 (Vito Cruz Station)</span>
+                                </div>
+                                <span class="landmark-tag">Transit</span>
+                            </div>
+
+                            <div class="landmark-item" data-filter-target="landmarks" data-category="hospitals">
+                                <div class="landmark-item-left">
+                                    <span class="landmark-icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2" /><path stroke-linecap="round" d="M12 8v8M8 12h8" /></svg>
+                                    </span>
+                                    <span class="landmark-name">Philippine General Hospital</span>
+                                </div>
+                                <span class="landmark-tag">Hospital</span>
+                            </div>
+
+                            <div class="landmark-item" data-filter-target="landmarks" data-category="hospitals">
+                                <div class="landmark-item-left">
+                                    <span class="landmark-icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2" /><path stroke-linecap="round" d="M12 8v8M8 12h8" /></svg>
+                                    </span>
+                                    <span class="landmark-name">Manila Doctors Hospital</span>
+                                </div>
+                                <span class="landmark-tag">Hospital</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="map-card">
+                        <div class="map-frame">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.3276662703816!2d120.99343947476839!3d14.577549776999251!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c99e909565f1%3A0xc3f17387a6df1f52!2s1952%20Taft%20Ave%2C%20Malate%2C%20Manila%2C%201004%20Metro%20Manila%2C%20Philippines!5e0!3m2!1sen!2sus!4v1726857185012!5m2!1sen!2sus" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google Map of 1952 Taft Avenue, Malate, Manila"></iframe>
+                        </div>
+                        <div class="map-card-footer">
+                            <span><strong>1952 Taft Avenue</strong>, Malate, Manila, Philippines</span>
+                            <span class="mono-label">Taft Corridor</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Elevated Editorial Testimonials -->
+        <section class="section-pad surface-warm" aria-labelledby="testimonials-heading">
+            <div class="container">
+                <div class="section-header centered">
+                    <span class="eyebrow">Resident &amp; Parent Perspectives</span>
+                    <h2 id="testimonials-heading" class="section-title">
+                        Trusted by <span class="serif-accent">Residents &amp; Families</span>
+                    </h2>
+                </div>
+
+                <div class="testimonials-grid">
+                    <article class="testimonial-card">
+                        <svg class="testimonial-quote-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M10 7L8 11H11V17H5V11L7 7H10ZM18 7L16 11H19V17H13V11L15 7H18Z" />
+                        </svg>
+                        <blockquote class="testimonial-quote">
+                            &ldquo;Living at Space Taft has been a game-changer. The amenities are top-notch and the location is incredibly convenient for my studies.&rdquo;
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <strong>Maria L.</strong>
+                            <span class="testimonial-role">Student</span>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <svg class="testimonial-quote-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M10 7L8 11H11V17H5V11L7 7H10ZM18 7L16 11H19V17H13V11L15 7H18Z" />
+                        </svg>
+                        <blockquote class="testimonial-quote">
+                            &ldquo;The security and management are excellent. It gives me peace of mind knowing my daughter is in a safe and supportive environment.&rdquo;
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <strong>Mr. Reyes</strong>
+                            <span class="testimonial-role">Parent</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Refined Dark-Navy CTA Section -->
+        <section class="cta-navy-band" aria-labelledby="cta-heading">
+            <div class="container cta-navy-inner">
+                <div class="cta-navy-copy">
+                    <span class="eyebrow">Leasing &amp; Sales Inquiries</span>
+                    <h2 id="cta-heading">Ready to Redefine Your Living Experience?</h2>
+                    <p>Inquire about our rates and availability today.</p>
+                </div>
+                <div class="cta-navy-actions">
+                    <a href="contact.html" class="btn btn-sage">
+                        <span>Contact Us</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <a href="space-taft.html#units" class="btn btn-ghost-light">Compare Unit Layouts</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Collapsible Speculative Redesign Portfolio Pill -->
+    <aside id="portfolio-pill" class="portfolio-pill" aria-label="Portfolio Redesign Notice">
+        <div class="portfolio-pill-panel">
+            <strong>Speculative Portfolio Redesign</strong>
+            <p>Developed by Antonio III Buenafe. Created strictly for educational and UI/UX portfolio purposes—not affiliated with or endorsed by Pacific Avelex.</p>
+        </div>
+        <button type="button" id="portfolio-pill-trigger" class="portfolio-pill-trigger" aria-expanded="false">
+            <span class="portfolio-pill-dot" aria-hidden="true"></span>
+            <span>Speculative Redesign</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 15l-6-6-6 6" />
+            </svg>
+        </button>
+    </aside>
+
+    <!-- Global Architectural Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand-plaque">
+                        <img src="images/pacific%20avelex.png" alt="Pacific Avelex Logo" width="105" height="63" />
+                    </div>
+                    <p class="footer-tagline">
+                        Space Taft is a 28-storey condormitel along Taft Avenue upgrading urban living for students, health workers, and young professionals.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="space-taft.html">Space Taft Details</a></li>
+                        <li><a href="updates.html">Construction Updates</a></li>
+                        <li><a href="downloads.html">Document Vault</a></li>
+                        <li><a href="contact.html">Contact &amp; Leasing</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Contact Details</h3>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-5.2-7-11a7 7 0 1114 0c0 5.8-7 11-7 11z" /><circle cx="12" cy="10" r="2.5" /></svg>
+                            <span>1952 Taft Avenue, Malate, Manila, Philippines</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 16.92z" /></svg>
+                            <a href="tel:+6325215717">+63 2 521 5717</a>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path stroke-linecap="round" stroke-linejoin="round" d="M3 7l9 6 9-6" /></svg>
+                            <a href="mailto:info@spacetaft.com">info@spacetaft.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy;2026 Pacific Avelex. All rights reserved.</p>
+                <p class="footer-advisory">
+                    Developed by Antonio III Buenafe &mdash; ADVISORY: This is only a speculative redesign created for educational and portfolio purposes. It is not affiliated with or endorsed by Pacific Avelex.
+                </p>
+            </div>
         </div>
     </footer>
 
     <script src="script.js"></script>
-
-    
 </body>
 </html>
