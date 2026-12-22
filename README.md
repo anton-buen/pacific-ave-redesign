@@ -1,3 +1,4 @@
+
 # Pacific Avelex — Space Taft Redesign
 [![HTML5](https://img.shields.io/badge/HTML5-Semantic%20DOM-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-Token%20Design%20System-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
@@ -23,18 +24,18 @@ This project solves both problems—transforming the web presence of **Space Taf
 
 ---
 
-### The Evolution: SHS Draft (V1) vs. 2026 Overhaul (V2)
+### The Evolution: First-Year CS Draft (V1) vs. 3rd-Year Agent Overhaul (V2)
 
-What began as a **first-year Senior High School (SHS)** front-end practice project has been systematically audited, refactored, and rebuilt using an agent-governed design workflow (**Google Antigravity** + strict `AGENTS.md` invariants).
+What began as a **first-year Computer Science** course project—built right after earning the **Legacy Responsive Web Design V8** certification from freeCodeCamp (Sep 2025)—was revisited in my **3rd year of university**. While my primary technical focus is **Machine Learning** rather than dedicated UI/UX design, this overhaul uses agent-governed engineering (**Google Antigravity** + strict `AGENTS.md` invariants) to bridge the gap and accelerate my front-end design intuition by modernizing past work.
 
-| Dimension | SHS Draft (V1) | 2026 Overhaul (V2) |
+| Dimension | First-Year CS Draft (V1) | 3rd-Year Agent Overhaul (V2) |
 | --- | --- | --- |
 | **Visual Identity** | Raw `#2a38a4` to `#7cb239` gradients, generic Poppins/Open Sans, heavy box shadows | **Architectural Urban Hospitality** token system (Alabaster `#F8F7F4`, Deep Cobalt `#1A246B`, Travertine `#EFE6BD`, Botanical Sage `#5E8C2A`) with Plus Jakarta Sans, Instrument Serif, and JetBrains Mono |
 | **CSS & DOM Hygiene** | 1,133 lines with duplicate selectors, undefined tokens, unrendered Liquid `{% ... %}` tags, and malformed closing tags | Single modular token-driven stylesheet, validated semantic HTML5, zero stray template syntax, and fixed contact email (`info@spacetaft.com`) |
 | **Iconography** | 20 raw OS emojis & HTML hex entities (`📚`, `🏋️`, `🔮`, `📄`) | Crisp monochrome inline `<svg>` architectural icons (`stroke="currentColor"`, `aria-hidden="true"`) |
 | **Archival Asset Framing** | Low-res slides stretched across `100vw`, causing blur and distortion | Resolution-aware editorial split hero (`390×297` Ken Burns stage) and framed architectural plates for unit and update thumbnails |
 | **Interactivity** | Static cards, raw `target="_blank"` blueprint links, unsorted updates, static `#` contact form | Interactive Zoom & Pan Blueprint Lightbox, Unit Comparison Matrix, `?unit=` pre-fill routing, chronological timeline filters, PDF preview modal, and live form validation |
-| **Portfolio Attribution** | Viewport-wide diagonal `body::before` watermark obstructing content | Collapsible bottom-left **Speculative Redesign** pill + structured dark-navy footer advisory |
+| **Engineering Workflow** | Manual HTML/CSS practice post-freeCodeCamp V8 certification | Spec-first agentic workflow (`AGENTS.md` guardrails + automated desktop/mobile browser verification) |
 
 ---
 
@@ -83,7 +84,7 @@ The platform intentionally runs on a **zero-build static architecture** so it de
 | **Design System & Layout** | CSS3 (Custom Properties, Grid, Flexbox) | Tokenized palette, glassmorphic sticky header, responsive scaling (`375px` to `1440px+`), `prefers-reduced-motion`. |
 | **Interactivity** | Vanilla ES6+ JavaScript | Ken Burns slideshow, `IntersectionObserver` scroll-spy, pointer drag-to-pan zoom, URL query pre-fill, form validation. |
 | **Typography & Icons** | Google Fonts, Inline SVG | `Plus Jakarta Sans`, `Instrument Serif`, `JetBrains Mono`, and custom monochrome architectural line icons. |
-| **Governance & Hosting** | `AGENTS.md`, Git, GitHub Pages | Enforces strict asset-path invariants during AI-assisted refactoring and zero-build static deployment. |
+| **Governance & Hosting** | `AGENTS.md`, Google Antigravity, GitHub Pages | Enforces strict asset-path invariants during AI-assisted refactoring and zero-build static deployment. |
 
 ---
 
@@ -121,7 +122,7 @@ npx serve .
 
 ### Agent-Governed Design Constraints (`AGENTS.md`)
 
-A core engineering goal of the V2 overhaul was demonstrating **controlled, non-hallucinatory AI-assisted refactoring**. Before any code was rewritten in Google Antigravity, an `AGENTS.md` contract was locked at the repository root to enforce:
+As an ML-focused engineer working outside my primary UI/UX specialization, a major goal of the V2 overhaul was practicing **controlled, non-hallucinatory AI-assisted engineering**. Before any code was rewritten in Google Antigravity, an `AGENTS.md` contract was locked at the repository root to enforce:
 
 1. **Zero Broken Legacy Paths:** Preserves every original asset filename verbatim—including legacy URL spaces (`pacific%20avelex.png`), typos (`space-taf-unit-15sqm%20(icon).jpg`), and singular/plural differences (`construction-updates-July-2016.pdf`).
 2. **Zero Fabricated Business Data:** Strictly forbids inventing residential rental/sale prices, vacancy counts, or extra testimonials beyond the two originals (`Maria L.` and `Mr. Reyes`).
@@ -138,11 +139,11 @@ A core engineering goal of the V2 overhaul was demonstrating **controlled, non-h
 
 ### Origin & History
 
-This repository documents my progression in front-end architecture and UI/UX engineering:
+This repository reflects how I use iterative revamps to build cross-disciplinary engineering range alongside my core Machine Learning focus:
 
 1. **Legacy Baseline:** Audited the original, desktop-locked web presence of Pacific Avelex's Space Taft condormitel along Taft Avenue, Manila.
-2. **First-Year Senior High Draft (V1):** Built my first multi-page responsive HTML/CSS/JS revamp to learn Flexbox, CSS Grid, and basic DOM scripting.
-3. **2026 Architectural Overhaul (V2):** Revisited the codebase with a disciplined design system, resolved legacy markup/CSS debt, engineered resolution-aware framing for archival assets, and introduced interactive real-estate UX patterns governed by `AGENTS.md`.
+2. **First-Year CS Draft (V1):** Built for my first-year Computer Science Programming course after completing the **freeCodeCamp Legacy Responsive Web Design V8** certification (Sep 2025), applying foundational semantic HTML5, Flexbox, CSS Grid, and vanilla DOM scripting.
+3. **Third-Year Agent-Driven Overhaul (V2):** Revisited in my 3rd year of university after learning how to orchestrate coding agents effectively. By treating UI/UX modernization as a constrained engineering problem—defining explicit visual tokens, `AGENTS.md` guardrails, and resolution-aware layouts—I transformed a rough student draft into a production-grade portfolio piece while accelerating my front-end design fluency.
 
 > *"Design depends largely on constraints."*
 > — **Charles Eames**
